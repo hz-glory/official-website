@@ -8,7 +8,7 @@ import { track } from "@/lib/analytics";
 import { localePath } from "@/lib/i18n";
 import { Logo } from "./Logo";
 
-const PRIMARY_HREFS = ["/about", "/solutions", "/compute"];
+const PRIMARY_HREFS = ["/about", "/solutions", "/pilot", "/compute"];
 const MORE_HREFS = ["/industries", "/cases", "/careers"];
 
 type Props = {
@@ -128,11 +128,13 @@ export function Header({ locale, dict }: Props) {
           </div>
 
           <Link
-            href={localePath(locale, "/contact?intent=client")}
+            href={localePath(locale, "/contact?intent=pilot&from=header")}
             className="btn btn-primary hidden !min-h-9 !px-4 !text-sm sm:inline-flex"
-            onClick={() => track("cta_click", { source: "header", href: "/contact?intent=client" })}
+            onClick={() =>
+              track("cta_click", { source: "header", href: "/contact?intent=pilot" })
+            }
           >
-            {dict.cta.consult}
+            {dict.cta.pilot}
           </Link>
 
           <button

@@ -89,10 +89,10 @@ export default async function SolutionsPage({ params }: Props) {
         locale={raw}
         title={dict.sectionCta.title}
         sub={dict.sectionCta.sub}
-        primaryLabel={dict.cta.consult}
-        primaryHref="/contact?intent=client"
-        secondaryLabel={dict.cta.compute}
-        secondaryHref="/compute"
+        primaryLabel={dict.cta.pilot}
+        primaryHref="/contact?intent=pilot&from=solutions"
+        secondaryLabel={dict.home.pilot.secondaryCta}
+        secondaryHref="/pilot"
         eventSource="solutions"
       />
     </>
