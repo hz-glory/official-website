@@ -15,6 +15,7 @@ export const en: Dictionary = {
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
     { href: "/solutions", label: "Solutions" },
+    { href: "/pilot", label: "30-Day Pilot" },
     { href: "/compute", label: "Compute & APIs" },
     { href: "/industries", label: "Industries" },
     { href: "/cases", label: "Case Studies" },
@@ -35,18 +36,19 @@ export const en: Dictionary = {
     inquiry: "Fill the procurement form",
     guide: "View trading guide",
     more: "More",
+    pilot: "Apply for the 30-day pilot",
   },
   sectionCta: {
     title: "Start with a diagnostic",
-    sub: "Tell us your scenario and goals—we route client, compute, career, and investment inquiries separately.",
+    sub: "Tell us your scenario and goals—we route pilot, client, compute, career, and investment inquiries separately.",
     secondaryAbout: "Read the FDE methodology",
   },
   home: {
     hero: {
       brand: "Glorion Intelligence",
       headline: "An on-site AI and digital transformation partner",
-      sub: "We operate through the Forward Deployed Engineer (FDE) model—not as a software vendor that “ships and leaves,” but as a team that defines problems with clients and delivers measurable outcomes. We also broker compute: GPU hardware and domestic and overseas foundation-model APIs, helping confirm specifications, match supply and demand, and coordinate contracting and delivery.",
-      primaryCta: "Book a diagnostic consult",
+      sub: "We operate through the Forward Deployed Engineer (FDE) model—not as a software vendor that “ships and leaves,” but as a team that defines problems with clients and delivers measurable outcomes. Start with a free 30-day engineering pilot before committing to a longer contract.",
+      primaryCta: "Apply for the 30-day pilot",
       secondaryCta: "Our methodology",
     },
     pain: {
@@ -190,10 +192,29 @@ export const en: Dictionary = {
       secondaryCta: "Inquire about compute",
       pills: ["RTX 5090", "H200", "B300", "Lease / purchase"],
     },
+    pilot: {
+      eyebrow: "30-day free pilot",
+      title: "Let’s build something together—before you commit to a contract",
+      tagline: "Build trust through delivery, not just promises.",
+      body: "One month. No cost. A scoped engineering pilot. We can work alongside your team, take on specific development tasks, or deliver a well-defined pilot project. If you are satisfied, we can explore a longer partnership. There is no obligation to continue.",
+      primaryCta: "Apply for the 30-day pilot",
+      secondaryCta: "See the full program",
+      facts: [
+        { label: "Pilot length", value: "30 Days" },
+        { label: "Customer cost", value: "$0" },
+        { label: "Engagement style", value: "Scope-based" },
+        { label: "Follow-on contract", value: "No obligation" },
+      ],
+    },
     finalCta: {
       title: "Start with a conversation",
-      sub: "Whether you want a pilot, compute or model-API matching, a partnership discussion, or a role on the team—we are glad to talk.",
+      sub: "Whether you want the 30-day pilot, compute or model-API matching, a partnership discussion, or a role on the team—we are glad to talk.",
       items: [
+        {
+          label: "30-Day Pilot",
+          href: "/pilot",
+          desc: "A free month of engineering before any contract",
+        },
         {
           label: "Client inquiry",
           href: "/contact?intent=client",
@@ -209,13 +230,75 @@ export const en: Dictionary = {
           href: "/careers",
           desc: "Work on site with strong engineers",
         },
-        {
-          label: "Investment",
-          href: "/contact?intent=invest",
-          desc: "Learn about our growth path",
-        },
       ],
     },
+  },
+  pilot: {
+    title: "30-Day Engineering Pilot Program",
+    sub: "Validate the partnership with a scoped free pilot before entering a commercial contract.",
+    eyebrow: "30-Day Engineering Pilot",
+    tagline: "Build trust through delivery, not just promises.",
+    intro:
+      "If you are looking for experienced software engineers or a reliable development partner, we offer a one-month, no-cost pilot. We can work alongside your existing team, take on specific development tasks, or deliver a well-defined pilot project. If you are satisfied, we can explore a longer-term partnership. There is no obligation to continue.",
+    factsTitle: "Pilot framework",
+    facts: [
+      { label: "Pilot length", value: "30 Days" },
+      { label: "Customer cost", value: "$0" },
+      { label: "Engagement style", value: "Scope-based" },
+      { label: "Follow-on contract", value: "No obligation" },
+    ],
+    servicesTitle: "Technical services available",
+    servicesSub: "Pick one or more capabilities for a scoped pilot with clear success criteria.",
+    services: [
+      {
+        title: "Software Engineering",
+        body: "Backend, frontend, and full-stack development for defined tasks and feature delivery.",
+      },
+      {
+        title: "AI & Agent Development",
+        body: "AI agents, RAG, LLM integration, and workflow automation.",
+      },
+      {
+        title: "Architecture & Modernization",
+        body: "System design, cloud-native architecture, and legacy modernization.",
+      },
+      {
+        title: "Cloud & DevOps",
+        body: "Cloud infrastructure, Kubernetes, and CI/CD.",
+      },
+    ],
+    processTitle: "How the pilot works",
+    processSub: "Less interviewing, more building—and real results you can review.",
+    process: [
+      {
+        title: "Discovery & Requirements",
+        body: "Understand your business and technical needs.",
+      },
+      {
+        title: "Scope & Success Criteria",
+        body: "Define the pilot scope and acceptance criteria.",
+      },
+      {
+        title: "30-Day Pilot",
+        body: "Build, collaborate, and deliver tangible outcomes.",
+      },
+      {
+        title: "Delivery Review",
+        body: "Assess delivery quality and working experience.",
+      },
+      {
+        title: "Commercial Partnership",
+        body: "Enter a formal commercial engagement only if both sides choose to.",
+      },
+    ],
+    teamTitle: "Who you work with",
+    teamBody:
+      "Our team includes experienced engineers from Alibaba and other leading technology companies in China, with deep expertise in software engineering, system architecture, cloud infrastructure, and AI solutions. We aim to serve clients worldwide with high-quality engineering—less interviewing, more building.",
+    referralTitle: "Referrals welcome",
+    referralBody:
+      "If someone in your network needs engineering talent or a reliable development partner, introduce us. We offer referral rewards and preferential pricing for follow-on collaborations.",
+    ctaTitle: "Let’s build something together",
+    ctaSub: "Share your scenario, desired scope, and timing. We will reply quickly and align on the pilot boundary.",
   },
   about: {
     title: "About Glorion",
@@ -1034,6 +1117,7 @@ export const en: Dictionary = {
     form: {
       intent: "Inquiry type",
       intents: [
+        { value: "pilot", label: "30-day pilot application" },
         { value: "client", label: "Client partnership" },
         { value: "compute", label: "Compute & model APIs" },
         { value: "career", label: "Careers" },

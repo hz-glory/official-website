@@ -58,6 +58,7 @@ export type Dictionary = {
     inquiry: string;
     guide: string;
     more: string;
+    pilot: string;
   };
   sectionCta: {
     title: string;
@@ -120,11 +121,41 @@ export type Dictionary = {
       secondaryCta: string;
       pills: string[];
     };
+    pilot: {
+      eyebrow: string;
+      title: string;
+      tagline: string;
+      body: string;
+      primaryCta: string;
+      secondaryCta: string;
+      facts: { label: string; value: string }[];
+    };
     finalCta: {
       title: string;
       sub: string;
       items: { label: string; href: string; desc: string }[];
     };
+  };
+  pilot: {
+    title: string;
+    sub: string;
+    eyebrow: string;
+    tagline: string;
+    intro: string;
+    factsTitle: string;
+    facts: { label: string; value: string }[];
+    servicesTitle: string;
+    servicesSub: string;
+    services: { title: string; body: string }[];
+    processTitle: string;
+    processSub: string;
+    process: { title: string; body: string }[];
+    teamTitle: string;
+    teamBody: string;
+    referralTitle: string;
+    referralBody: string;
+    ctaTitle: string;
+    ctaSub: string;
   };
   about: {
     title: string;

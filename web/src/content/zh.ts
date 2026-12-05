@@ -15,6 +15,7 @@ export const zh: Dictionary = {
     { href: "/", label: "首页" },
     { href: "/about", label: "关于我们" },
     { href: "/solutions", label: "业务与服务" },
+    { href: "/pilot", label: "30天陪跑" },
     { href: "/compute", label: "算力与模型" },
     { href: "/industries", label: "行业与场景" },
     { href: "/cases", label: "案例" },
@@ -35,18 +36,19 @@ export const zh: Dictionary = {
     inquiry: "填写采购需求表",
     guide: "查看交易指南",
     more: "更多",
+    pilot: "申请30天陪跑",
   },
   sectionCta: {
     title: "从一次诊断开始",
-    sub: "告诉我们你的场景与目标，我们会按客户合作、算力与模型、招聘或投资合作分类跟进。",
+    sub: "告诉我们你的场景与目标，我们会按客户合作、30天陪跑、算力与模型、招聘或投资合作分类跟进。",
     secondaryAbout: "了解 FDE 方法论",
   },
   home: {
     hero: {
       brand: "光荣智能",
       headline: "深入现场的 AI 与数字化转型伙伴",
-      sub: "我们采用前置部署工程师（FDE）模式——不做“卖软件”的乙方，而是与客户共同定义问题、共同交付结果。同时拓展算力资源代理，覆盖 GPU 硬件与海内外大模型 API，协助确认规格、撮合供需并协同签约交付。",
-      primaryCta: "预约诊断咨询",
+      sub: "我们采用前置部署工程师（FDE）模式——不做“卖软件”的乙方，而是与客户共同定义问题、共同交付结果。现在可用 30 天免费陪跑先验证协作，再谈长期合同。",
+      primaryCta: "申请30天陪跑",
       secondaryCta: "了解我们的方法论",
     },
     pain: {
@@ -185,10 +187,29 @@ export const zh: Dictionary = {
       secondaryCta: "咨询算力需求",
       pills: ["RTX 5090", "H200", "B300", "租赁 / 购买"],
     },
+    pilot: {
+      eyebrow: "30天免费陪跑",
+      title: "先一起做起来，再决定要不要签约",
+      tagline: "用交付建立信任，而不只是承诺。",
+      body: "一个月、零费用、有明确范围的工程试点。可与现有团队并肩，也可承接边界清晰的试点项目。满意再谈长期合作，不满意也无需继续。",
+      primaryCta: "申请30天陪跑",
+      secondaryCta: "查看完整计划",
+      facts: [
+        { label: "试合作周期", value: "30 Days" },
+        { label: "客户试合作费用", value: "$0" },
+        { label: "合作方式", value: "Scope-based" },
+        { label: "后续合同义务", value: "No obligation" },
+      ],
+    },
     finalCta: {
       title: "从一次对话开始",
-      sub: "无论您希望启动试点、匹配算力或模型接口、探讨合作，还是加入团队，我们都欢迎沟通。",
+      sub: "无论您希望启动 30 天陪跑、匹配算力或模型接口、探讨合作，还是加入团队，我们都欢迎沟通。",
       items: [
+        {
+          label: "30天陪跑",
+          href: "/pilot",
+          desc: "一个月免费工程试点，先交付再谈合同",
+        },
         {
           label: "客户咨询",
           href: "/contact?intent=client",
@@ -204,13 +225,75 @@ export const zh: Dictionary = {
           href: "/careers",
           desc: "与优秀工程师一起深入现场",
         },
-        {
-          label: "投资合作",
-          href: "/contact?intent=invest",
-          desc: "了解成长路径与合作意向",
-        },
       ],
     },
+  },
+  pilot: {
+    title: "30天工程陪跑计划",
+    sub: "先用一次有边界的免费试点验证协作，再决定是否进入正式商业合作。",
+    eyebrow: "30-Day Engineering Pilot",
+    tagline: "用交付建立信任，而不只是承诺。",
+    intro:
+      "如果你在找经验丰富的软件工程师，或可靠的研发合作伙伴，我们提供为期一个月、零费用的陪跑试点。可以与现有团队并肩开发，也可以承接边界清晰的试点项目。满意后再谈长期合作；不满意，也没有继续的义务。",
+    factsTitle: "试合作框架",
+    facts: [
+      { label: "试合作周期", value: "30 Days" },
+      { label: "客户试合作费用", value: "$0" },
+      { label: "合作方式", value: "Scope-based" },
+      { label: "后续合同义务", value: "No obligation" },
+    ],
+    servicesTitle: "可提供的技术服务",
+    servicesSub: "按试点范围选定一项或多项，写清验收标准后开工。",
+    services: [
+      {
+        title: "Software Engineering",
+        body: "后端、前端与全栈开发，承接明确任务与功能交付。",
+      },
+      {
+        title: "AI & Agent Development",
+        body: "智能体、RAG、大模型集成与流程自动化。",
+      },
+      {
+        title: "Architecture & Modernization",
+        body: "系统架构设计、云原生改造与遗留系统现代化。",
+      },
+      {
+        title: "Cloud & DevOps",
+        body: "云基础设施、Kubernetes 与 CI/CD。",
+      },
+    ],
+    processTitle: "合作流程",
+    processSub: "少面试，多动手——用真实交付判断是否适合长期合作。",
+    process: [
+      {
+        title: "Discovery & Requirements",
+        body: "了解客户业务及技术需求。",
+      },
+      {
+        title: "Scope & Success Criteria",
+        body: "确定试点范围及验收标准。",
+      },
+      {
+        title: "30-Day Pilot",
+        body: "实际开发、协作及成果交付。",
+      },
+      {
+        title: "Delivery Review",
+        body: "评估交付质量与合作体验。",
+      },
+      {
+        title: "Commercial Partnership",
+        body: "双方自愿进入正式商业合作。",
+      },
+    ],
+    teamTitle: "团队背景",
+    teamBody:
+      "核心成员来自阿里巴巴等中国领先科技公司，覆盖软件工程、系统架构、云计算与 AI 解决方案。目标是为全球客户提供高质量工程服务——减少冗长面试，直接用交付建立信任。",
+    referralTitle: "推荐合作",
+    referralBody:
+      "欢迎引荐有工程人才或研发伙伴需求的团队。我们可为推荐方提供推荐激励，并为后续正式合作提供优惠条件。",
+    ctaTitle: "一起先做起来",
+    ctaSub: "留下场景、期望范围与时间窗口。我们会尽快回复，并约定试点边界。",
   },
   about: {
     title: "关于光荣智能",
@@ -992,6 +1075,7 @@ export const zh: Dictionary = {
     form: {
       intent: "咨询类型",
       intents: [
+        { value: "pilot", label: "30天陪跑申请" },
         { value: "client", label: "客户合作" },
         { value: "compute", label: "算力与模型服务" },
         { value: "career", label: "招聘沟通" },

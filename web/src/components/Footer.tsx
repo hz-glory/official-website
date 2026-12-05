@@ -29,7 +29,7 @@ export function Footer({ locale, dict }: Props) {
           <ul className="space-y-2 text-sm text-[var(--ink-soft)]">
             {dict.nav
               .filter((item) =>
-                ["/about", "/solutions", "/compute", "/industries", "/cases", "/careers"].includes(
+                ["/about", "/solutions", "/pilot", "/compute", "/industries", "/cases", "/careers"].includes(
                   item.href,
                 ),
               )
@@ -51,6 +51,14 @@ export function Footer({ locale, dict }: Props) {
             {locale === "zh" ? "开始合作" : "Get started"}
           </p>
           <ul className="space-y-2 text-sm text-[var(--ink-soft)]">
+            <li>
+              <Link
+                href={localePath(locale, "/pilot")}
+                className="transition-colors hover:text-[var(--teal)]"
+              >
+                {dict.cta.pilot}
+              </Link>
+            </li>
             <li>
               <Link
                 href={localePath(locale, "/contact?intent=client")}

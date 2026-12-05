@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PilotFacts } from "@/components/PilotFacts";
 import { Reveal } from "@/components/Reveal";
 import { getDictionary, isLocale, localePath } from "@/lib/i18n";
 import { pageMeta } from "@/lib/seo";
@@ -56,7 +57,7 @@ export default async function HomePage({ params }: Props) {
           </p>
           <div className="hero-animate-delay-2 mt-8 flex flex-wrap gap-3">
             <Link
-              href={localePath(locale, "/contact?intent=client")}
+              href={localePath(locale, "/contact?intent=pilot&from=home-hero")}
               className="btn btn-primary"
             >
               {dict.home.hero.primaryCta}
@@ -68,12 +69,41 @@ export default async function HomePage({ params }: Props) {
               {dict.home.hero.secondaryCta}
             </Link>
             <Link
-              href={localePath(locale, "/compute")}
+              href={localePath(locale, "/pilot")}
               className="inline-flex items-center text-sm font-semibold text-[#fff8f0]"
             >
-              {dict.home.compute.primaryCta} →
+              {dict.home.pilot.secondaryCta} →
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="pilot-spotlight border-b border-[var(--line)]">
+        <div className="container py-12 sm:py-16">
+          <Reveal>
+            <div className="max-w-3xl">
+              <p className="eyebrow">{dict.home.pilot.eyebrow}</p>
+              <h2 className="heading mt-4 text-3xl sm:text-5xl">{dict.home.pilot.title}</h2>
+              <p className="serif mt-5 text-xl font-medium leading-snug text-[var(--ink)] sm:text-2xl">
+                {dict.home.pilot.tagline}
+              </p>
+              <p className="lead mt-4">{dict.home.pilot.body}</p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link
+                  href={localePath(locale, "/contact?intent=pilot&from=home-pilot")}
+                  className="btn btn-primary"
+                >
+                  {dict.home.pilot.primaryCta}
+                </Link>
+                <Link href={localePath(locale, "/pilot")} className="btn btn-secondary">
+                  {dict.home.pilot.secondaryCta}
+                </Link>
+              </div>
+            </div>
+          </Reveal>
+          <Reveal>
+            <PilotFacts facts={dict.home.pilot.facts} className="mt-10" />
+          </Reveal>
         </div>
       </section>
 
