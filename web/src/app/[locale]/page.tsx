@@ -214,7 +214,7 @@ export default async function HomePage({ params }: Props) {
       <section className="section">
         <div className="container">
           <Reveal>
-            <p className="eyebrow">{locale === "zh" ? "痛点共鸣" : "Resonance"}</p>
+            <p className="eyebrow">{locale === "zh" ? "常见挑战" : "Common constraints"}</p>
             <h2 className="heading mt-3 text-3xl sm:text-4xl">{dict.home.pain.title}</h2>
             <p className="lead mt-4">{dict.home.pain.sub}</p>
           </Reveal>
@@ -412,7 +412,7 @@ export default async function HomePage({ params }: Props) {
       <section className="section bg-[color-mix(in_srgb,var(--bg-muted)_50%,transparent)]">
         <div className="container">
           <Reveal>
-            <p className="eyebrow">{locale === "zh" ? "成长范式" : "Growth model"}</p>
+            <p className="eyebrow">{locale === "zh" ? "合作路径" : "Engagement path"}</p>
             <h2 className="heading mt-3 text-3xl sm:text-4xl">{dict.home.growth.title}</h2>
             <p className="lead mt-4">{dict.home.growth.sub}</p>
           </Reveal>

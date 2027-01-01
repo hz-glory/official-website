@@ -35,7 +35,7 @@ export default async function IndustriesPage({ params }: Props) {
       ? {
           persona: "典型客户",
           scenarios: "首选切入与后续扩展",
-          problems: "常见卡点",
+          problems: "常见挑战",
           primary: "五类客户",
           core: "持续服务的场景",
           secondary: "延展场景",
@@ -43,9 +43,9 @@ export default async function IndustriesPage({ params }: Props) {
       : {
           persona: "Typical clients",
           scenarios: "Entry and later expansion",
-          problems: "Common blockers",
+          problems: "Common challenges",
           primary: "Five client types",
-          core: "Scenes we still serve",
+          core: "Continuing service areas",
           secondary: "Adjacent",
         };
 

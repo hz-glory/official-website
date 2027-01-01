@@ -41,8 +41,8 @@ export default async function ContactPage({ params, searchParams }: Props) {
               <div className="border-t border-[var(--line)] pt-6">
                 <p className="text-sm leading-relaxed text-[var(--ink-soft)]">
                   {raw === "zh"
-                    ? "申请试点时，请带上一项耗时业务流程和一批脱敏样本。我们会先约定范围、负责人和验收指标，再跟进 30 天免费陪跑、客户合作、算力询价、招聘或投资。"
-                    : "For a pilot, bring one time-consuming workflow and a batch of anonymized samples. We first agree scope, owner, and acceptance metrics, then route pilot, client, compute, career, and investment inquiries."}
+                    ? "申请试点时，请提供一项耗时业务流程及一批脱敏样本。双方先行确认范围、负责人与验收指标，再分别跟进 30 天免费试点、客户合作、算力询价、招聘或投资。"
+                    : "For a pilot, please provide one time-consuming workflow and a set of anonymized samples. Scope, owner, and acceptance metrics are confirmed first, after which pilot, client, compute, career, and investment inquiries are routed."}
                 </p>
                 <p className="mt-3 text-xs leading-relaxed text-[var(--ink-muted)]">
                   {dict.contact.form.privacyNote}
