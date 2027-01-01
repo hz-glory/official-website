@@ -4,20 +4,20 @@ export const en: Dictionary = {
   meta: {
     title: "Glorion Intelligence",
     description:
-      "Glorion Intelligence is an AI and digital transformation partner built on the Forward Deployed Engineer model. We also broker compute hardware and domestic and overseas foundation-model APIs, helping align specifications and coordinate contracting and delivery.",
+      "Glorion Intelligence combines business consulting with technical delivery for enterprise AI. Start from one concrete workflow, prove the effect in 30 days, then decide whether to expand.",
   },
   brand: {
     name: "光荣智能",
     nameEn: "Glorion Intelligence",
-    tagline: "Embedded on site. Accountable for results.",
+    tagline: "Start from one business problem. Prove it in 30 days.",
   },
   nav: [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/solutions", label: "Solutions" },
+    { href: "/solutions", label: "Products" },
     { href: "/pilot", label: "30-Day Pilot" },
     { href: "/compute", label: "Compute & APIs" },
-    { href: "/industries", label: "Industries" },
+    { href: "/industries", label: "How to choose" },
     { href: "/cases", label: "Case Studies" },
     { href: "/careers", label: "Careers" },
     { href: "/contact", label: "Contact" },
@@ -39,17 +39,17 @@ export const en: Dictionary = {
     pilot: "Apply for the 30-day pilot",
   },
   sectionCta: {
-    title: "Start with a diagnostic",
-    sub: "Tell us your scenario and goals—we route pilot, client, compute, career, and investment inquiries separately.",
+    title: "Start with one concrete problem",
+    sub: "Bring one time-consuming workflow and a batch of anonymized samples. We first agree the pilot scope, owner, and acceptance metrics, then start a 30-day free pilot. Expand only if it meets the bar. There is no obligation to continue.",
     secondaryAbout: "Read the FDE methodology",
   },
   home: {
     hero: {
       brand: "Glorion Intelligence",
-      headline: "An on-site AI and digital transformation partner",
-      sub: "We operate through the Forward Deployed Engineer (FDE) model—not as a software vendor that “ships and leaves,” but as a team that defines problems with clients and delivers measurable outcomes. Start with a free 30-day engineering pilot before committing to a longer contract.",
-      primaryCta: "Apply for the 30-day pilot",
-      secondaryCta: "Our methodology",
+      headline: "Business consulting and technical delivery, in one enterprise AI team",
+      sub: "Start from one concrete business problem and prove the effect in 30 days. Success is improvement in efficiency, cost, and quality—not a software handoff. One problem, 30 days, a $0 pilot: agree quantitative acceptance first, then decide whether to expand.",
+      primaryCta: "Apply for the 30-day free pilot",
+      secondaryCta: "See products and delivery modes",
     },
     pain: {
       title: "Three familiar dead ends",
@@ -70,106 +70,105 @@ export const en: Dictionary = {
       ],
     },
     method: {
-      title: "The FDE method, distilled",
-      sub: "Engineers embed deeply with the client. Consulting and delivery stay in one loop. Business KPIs become the milestones.",
+      title: "The FDE four-step loop",
+      sub: "Our own forward-deployed team works on site. Consulting and delivery stay together. Quantitative acceptance is agreed before the work starts.",
       steps: [
         {
           title: "Diagnose",
-          body: "Clarify goals, data readiness, and AI maturity—then define measurable success criteria.",
+          body: "Map the business goal and the data, then agree measurable acceptance criteria.",
         },
         {
           title: "Co-build on site",
-          body: "Forward deployed engineers work alongside operators to design and validate solutions in context.",
+          body: "Engineers work in the field and design the approach with the operators.",
         },
         {
-          title: "Iterate",
-          body: "Short cycles driven by real usage—so systems enter daily work instead of sitting unused.",
+          title: "Iterate in the field",
+          body: "Collect real usage feedback. If results drift, tighten access first.",
         },
         {
-          title: "Deliver KPIs",
-          body: "Success is efficiency, cost, quality, and other operating metrics—not a signed acceptance form alone.",
+          title: "Accept on results",
+          body: "Check efficiency, cost, and quality. Keep what works, then adjust the plan.",
         },
       ],
     },
     capabilities: {
-      title: "Capability system",
-      sub: "From diagnosis to production—and from validated projects to reusable product assets.",
+      title: "How capability grows",
+      sub: "From compute and models, through consulting, custom build, and operations, to reusable industry products.",
       items: [
         {
-          title: "Compute and model APIs",
-          body: "Match RTX 5090, H200, and B300 for lease or purchase, and help with domestic and overseas model API access. Specs, budget, and timing are confirmed through the inquiry form.",
+          title: "Compute and models",
+          body: "Lease or buy RTX 5090, H200, and B300, and help settle domestic and overseas model APIs—so compute, models, applications, and delivery stay in one loop.",
         },
         {
-          title: "Business & technology consulting",
-          body: "Digital / AI maturity diagnostics, capability assessment, and roadmap design.",
+          title: "Business and technology consulting",
+          body: "Start from one concrete problem and align goals, data, and an acceptance bar that can be checked.",
         },
         {
           title: "Custom development",
-          body: "Agentic process automation, industry agents, and system integration.",
+          body: "FDE engineers keep consulting and delivery in one team, and add capability on top of systems the client already runs.",
         },
         {
-          title: "Long-term operations & iteration",
-          body: "On-site support and continuous optimization so value compounds after launch.",
+          title: "Long-term operations and iteration",
+          body: "After launch, keep iterating against operating metrics and leave the working method on site.",
         },
         {
           title: "Industry productization",
-          body: "Abstract proven capabilities into reusable industry products and information services.",
+          body: "Proven methods can later become reusable industry products. Clients still face one delivery interface.",
         },
       ],
     },
     industries: {
-      title: "Industries & scenarios",
-      sub: "We concentrate on smart manufacturing and institutional digital transformation, expand compute hardware and model-API brokerage, deepen core scenarios, and extend selectively elsewhere.",
+      title: "Where to start",
+      sub: "Five common client types each have a first entry point. Pilot one place, then expand only after acceptance.",
       primary: [
         {
-          title: "Compute resources and model APIs",
-          body: "Match RTX 5090, H200, and B300 for lease or purchase, plus domestic and overseas model APIs. Price and timing are confirmed in writing after an inquiry.",
+          title: "Manufacturers",
+          body: "Start with a manufacturing agent or a single-department pilot, then extend to scheduling, manufacturing execution, and system connectors.",
         },
         {
-          title: "Smart manufacturing transformation",
-          body: "Embed AI and data capabilities into real production and operations through on-site delivery.",
+          title: "Cross-border brands",
+          body: "First test classification and policy matching, then connect content production and customer follow-up.",
         },
         {
-          title: "Public & enterprise digital transformation",
-          body: "Serve large institutions and public-service scenarios with reliable engineering and long-term trust.",
+          title: "Education and retail",
+          body: "Start from one campus or one store with a training platform or commerce mini-program, then copy headquarters templates and follow-up.",
         },
         {
-          title: "Trade & supply-chain digitization",
-          body: "Turn long-cycle trade operations—contracts, containers, inventory, and settlement—into a coordinated, auditable system.",
+          title: "IT service firms",
+          body: "Trial one or two operations and security products, then package log, access, and security lines.",
+        },
+        {
+          title: "Hardware brands",
+          body: "Preload AI software on one device line, then extend per-unit licensing to more categories.",
         },
       ],
-      secondary: [
-        "Human resources",
-        "Agentic process automation",
-        "RV / mobility",
-        "Finance / banking",
-      ],
+      secondary: ["Compute and models", "Public services", "Trade coordination"],
     },
     cases: {
       title: "Selected cases",
-      sub: "Shop-floor nesting, trade documents, hiring platforms, trade operations—and knowledge, contact-center, and case-handling systems for public services.",
+      sub: "See where each project started, how the loop closed, and what could expand next. Outcomes follow each project’s acceptance criteria.",
     },
     growth: {
-      title: "Three-stage growth model",
-      sub: "Engagements are not one-off projects. Start with a bounded paid pilot; deepen when results prove out—toward productization and longer partnerships.",
+      title: "How we work together",
+      sub: "A free pilot proves the effect. Expansion is decided by the result. There is no obligation to continue.",
       stages: [
         {
-          title: "Paid technical validation",
-          body: "Enter through a scoped, billable engagement that proves the team and approach in a real scenario.",
-          period: "Typical cycle: 1–3 months",
+          title: "Paid proof on the live problem",
+          body: "After a successful 30-day free pilot, use 1–3 months to prove the approach solves the field problem.",
+          period: "1–3 months",
         },
         {
-          title: "Internal scale-up & product abstraction",
-          body: "Turn validated capability into a durable internal system while extracting portable engines and frameworks.",
-          period: "Typical cycle: 3–6 months",
+          title: "Turn the method into a system",
+          body: "Freeze what works into tools the team can keep using, and reuse it in more departments.",
+          period: "3–6 months",
         },
         {
-          title: "External productization & deeper partnership",
-          body: "Extend proven capabilities to a broader market, while exploring deeper collaboration with early clients.",
+          title: "Productize reusable capability",
+          body: "Proven capability can later be offered more widely, while clients still meet one delivery interface.",
           period: "After 6 months",
         },
       ],
-      note: "Progress is milestone-driven by agreed metrics, not calendar-driven. We remain open to strategic client alignment and multiple forms of capital partnership.",
+      note: "The next stage starts only when the agreed metrics are met. The calendar does not advance it automatically.",
     },
     trust: {
       title: "Team & technical judgment",
@@ -183,6 +182,22 @@ export const en: Dictionary = {
     outlook: {
       title: "Why this moment",
       body: "Foundation models lowered the cost of building intelligent features. The hard part remains embedding capability into workflows and sustaining operating results. The forward-deployed model closes the gap between field understanding, engineering, and KPI accountability; matching compute hardware and model APIs determines whether training and inference can run on time and through compliant channels. The window is open—repeatable methods and resource coordination decide who can turn deep projects into scalable assets.",
+    },
+    products: {
+      eyebrow: "Product system",
+      title: "One interface, eight product families",
+      sub: "Glorion’s own work, plus partner and open-source capability. Clients meet one interface. FDE engineers deliver it. You do not have to assemble vendors yourself.",
+      cta: "View products",
+      families: [
+        { name: "Agent platforms and delivery", units: "11 units", body: "Our industry agents, plus partner agent platforms." },
+        { name: "Enterprise AI stack", units: "12 units", body: "Application, hub, business, and foundation layers." },
+        { name: "Growth and customer operations", units: "7 units", body: "Content loops, plus omnichannel service and follow-up." },
+        { name: "IT operations and security", units: "38 products", body: "Operations, log, and security tools that can be trialed first." },
+        { name: "Productivity tools", units: "18 products", body: "Local-first desktop and mobile tools. Data can stay on the device." },
+        { name: "AI infrastructure", units: "6 units", body: "Lightweight, commercially usable runtime components." },
+        { name: "Compute and models", units: "4 units", body: "RTX 5090, H200, B300, and model-API inquiries." },
+        { name: "AI hardware", units: "4 units", body: "AI displays, portable screens, and frames, with preload licensing." },
+      ],
     },
     compute: {
       eyebrow: "New offering",
@@ -207,13 +222,13 @@ export const en: Dictionary = {
       ],
     },
     finalCta: {
-      title: "Start with a conversation",
-      sub: "Whether you want the 30-day pilot, compute or model-API matching, a partnership discussion, or a role on the team—we are glad to talk.",
+      title: "Bring one concrete problem",
+      sub: "Prepare one time-consuming workflow and a batch of anonymized samples. We first agree scope, owner, and acceptance metrics, then start the 30-day free pilot.",
       items: [
         {
           label: "30-Day Pilot",
-          href: "/pilot",
-          desc: "A free month of engineering before any contract",
+          href: "/contact?intent=pilot&from=home-final",
+          desc: "One problem, 30 days, a $0 pilot",
         },
         {
           label: "Client inquiry",
@@ -239,7 +254,7 @@ export const en: Dictionary = {
     eyebrow: "30-Day Engineering Pilot",
     tagline: "Build trust through delivery, not just promises.",
     intro:
-      "If you are looking for experienced software engineers or a reliable development partner, we offer a one-month, no-cost pilot. We can work alongside your existing team, take on specific development tasks, or deliver a well-defined pilot project. If you are satisfied, we can explore a longer-term partnership. There is no obligation to continue.",
+      "Start from one concrete business problem. Bring one time-consuming workflow and a batch of anonymized samples. We first agree the pilot scope, owner, and acceptance metrics, then run a 30-day, $0 pilot. Expand only if it meets the bar. There is no obligation to continue.",
     factsTitle: "Pilot framework",
     facts: [
       { label: "Pilot length", value: "30 Days" },
@@ -298,7 +313,7 @@ export const en: Dictionary = {
     referralBody:
       "If someone in your network needs engineering talent or a reliable development partner, introduce us. We offer referral rewards and preferential pricing for follow-on collaborations.",
     ctaTitle: "Let’s build something together",
-    ctaSub: "Share your scenario, desired scope, and timing. We will reply quickly and align on the pilot boundary.",
+    ctaSub: "Bring one time-consuming workflow and a batch of anonymized samples. We first agree scope, owner, and acceptance metrics. Expand only if the bar is met. There is no obligation to continue.",
   },
   about: {
     title: "About Glorion",
@@ -308,7 +323,7 @@ export const en: Dictionary = {
       paragraphs: [
         "Glorion Intelligence started from a simple conviction: digital and AI programs should not end at “go-live acceptance.” Too many systems fade after the contract closes, while business teams never see KPI movement.",
         "We chose the Forward Deployed Engineer model over classic outsourcing or a pure product-only path—because effective intelligence happens in the client’s operating reality: workflows, data quality, and how people collaborate.",
-        "Our vision is to be a trusted long-term partner: from diagnosis to delivery, from project validation to productized assets—defining problems together and owning outcomes together.",
+        "Our vision is to be a trusted long-term partner: start from one concrete business problem, prove the effect in 30 days, then decide by operating metrics whether to expand. Success is improvement in efficiency, cost, and quality—not a software handoff.",
         "Alongside on-site intelligence delivery, we now broker compute resources: matching RTX 5090, H200, and B300 for lease or purchase, plus domestic and overseas foundation-model APIs, and coordinating specification confirmation, contracting, and delivery.",
       ],
     },
@@ -323,21 +338,19 @@ export const en: Dictionary = {
       local: {
         title: "How Glorion practices it locally",
         points: [
-          "Milestones defined by operating KPIs, not deliverables alone",
-          "Consulting and engineering in one accountable team",
-          "Milestone gates—advance only when metrics are met",
-          "Allow deep projects to crystallize into reusable product assets",
+          "Our own FDE team works on site, with consulting and delivery in one group",
+          "Quantitative acceptance is agreed first, then checked against efficiency, cost, and quality",
+          "If field results drift, access is tightened before the method is widened",
+          "We can also take FDE-style work on partner platforms such as Soiawork and Gravity",
         ],
       },
       lifecycle: {
         title: "Engagement lifecycle",
         steps: [
-          "Diagnosis & maturity assessment",
-          "Solution co-creation",
-          "On-site build & rapid validation",
-          "Iteration",
-          "KPI delivery",
-          "Long-term partnership & evolution",
+          "Diagnose: map goals and data, then agree measurable acceptance",
+          "Co-build on site: engineers design with the operators",
+          "Iterate in the field: collect real feedback; tighten access if results drift",
+          "Accept on results: check efficiency, cost, and quality, then keep what works",
         ],
       },
     },
@@ -383,8 +396,134 @@ export const en: Dictionary = {
     },
   },
   solutions: {
-    title: "Solutions",
-    sub: "Every offering follows one logic: align on the problem, co-build the answer, and stay accountable for business results. Compute hardware and domestic / overseas model-API brokerage is our newly expanded trading and coordination capability.",
+    title: "Products and solutions",
+    sub: "Eight product families and about 100 sellable units. Clients meet one interface. FDE engineers deliver it. Specs, price, and timing are confirmed in writing.",
+    supplyTitle: "A 1+8 supply structure",
+    supplyBody:
+      "Glorion’s own capability, seven partners, and one open-source project. Clients face one interface, not a pile of vendors. FDE engineers take the chosen capability onto the floor. We can also take FDE-style work on partner platforms.",
+    metricNote:
+      "Quantitative notes below come from product documents or past project language. They are for selection only. Each client’s result is judged by that project’s acceptance criteria, and is not a performance promise.",
+    familiesTitle: "Eight product families",
+    familiesSub: "Choose a family first, then a delivery mode. Compute and models still go through inquiry.",
+    families: [
+      {
+        name: "Agent platforms and delivery",
+        units: "11 units",
+        body: "Five of our industry agents, plus partner capability such as Soiawork, Agent, data tools, and IDP.",
+      },
+      {
+        name: "Enterprise AI stack",
+        units: "12 units",
+        body: "YunYi YUWOM is implemented in application, hub, business, and foundation layers, graded by integration readiness.",
+      },
+      {
+        name: "Growth and customer operations",
+        units: "7 units",
+        body: "KeQu closes the loop from content production to review. Baiying Gravity covers omnichannel service, collections, and care.",
+      },
+      {
+        name: "IT operations and security",
+        units: "38 products",
+        body: "ManageEngine operations and security products. Trial one or two first, then package what you need.",
+      },
+      {
+        name: "Productivity tools",
+        units: "18 products",
+        body: "Ruoran local-first tools for macOS and mobile. The emphasis is data staying on the device.",
+      },
+      {
+        name: "AI infrastructure",
+        units: "6 units",
+        body: "The Harnix family: a lightweight runtime under Apache-2.0, usable for development and commercial work.",
+      },
+      {
+        name: "Compute and models",
+        units: "4 own units",
+        body: "Lease or buy RTX 5090, H200, and B300, and help settle domestic and overseas model APIs. Inquiry only.",
+        href: "/compute",
+      },
+      {
+        name: "AI hardware",
+        units: "4 units",
+        body: "Datou AI displays, portable screens, and frames. AI licenses can be preloaded for hardware partners. Minimum quantities are confirmed in writing.",
+      },
+    ],
+    deliveryTitle: "Eight delivery modes",
+    deliverySub: "The same family can be bought in more than one way. Confirm the mode before the scope.",
+    deliveries: [
+      { code: "D1", title: "Project delivery", body: "Deliver a pilot or project scope. Acceptance follows the agreed metrics." },
+      { code: "D2", title: "Private deploy + license + on-site", body: "Run in the client environment, with licensing and field support." },
+      { code: "D3", title: "SaaS subscription + customization", body: "Subscribe to the standard capability, then customize the workflow." },
+      { code: "D4", title: "Agency + original license", body: "Provide the original vendor license through an agency, with implementation coordination." },
+      { code: "D5", title: "Download / buyout + online subscription", body: "Fits productivity tools: buy out or subscribe, under the product rules." },
+      { code: "D6", title: "Open source + commercial license", body: "Open-source components can be evaluated. Commercial use follows the matching license." },
+      { code: "D7", title: "Inquiry", body: "Compute and model APIs do not publish batch prices. Inquire by spec and budget." },
+      { code: "D8", title: "Hardware agency + per-unit license", body: "Hardware supply and software licensing are confirmed separately, then extended per unit." },
+    ],
+    productsTitle: "Core products",
+    productsSub: "Each card keeps only what selection needs. Our industry agents start by working with existing systems, not by replacing them first.",
+    products: [
+      {
+        name: "Our industry agents",
+        body: "Manufacturing, content and GEO, cross-border product compliance, education and training, and commerce mini-programs. Compatible with WorkBuddy, Doubao, Qwen, Soiawork, and AWS Quick Desktop.",
+        anchor: "Does not replace the systems already in place",
+        fit: "Teams with live business systems that want agent capability added first",
+      },
+      {
+        name: "Soiawork",
+        body: "Computer-use agents, an in-house model, and a patent set, for enterprise work that has to be done inside real software screens.",
+        anchor: "Product documents: OSWorld 90.2%",
+        fit: "Organizations whose work crosses several systems and still depends on dense manual operation",
+      },
+      {
+        name: "YunYi YUWOM stack",
+        body: "Graded by integration readiness: add connectors when readiness is high, customize when it is middling, and upgrade the platform first when it is low.",
+        anchor: "Implemented by readiness grade",
+        fit: "Organizations that need an enterprise AI stack, not a single tool",
+      },
+      {
+        name: "Baiying Gravity",
+        body: "Service and follow-up agents across voice, WeCom, WhatsApp, and SMS, with quality checks and alerts. Go-live timing follows project assessment.",
+        anchor: "Product documents: omnichannel agents, as fast as about one day",
+        fit: "Teams that need service, collections, or care closed across channels",
+      },
+      {
+        name: "KeQu content growth",
+        body: "Batch production, execution, return, and review form one loop for multi-account content operations.",
+        anchor: "Product documents: content cost −98%, efficiency +90%",
+        fit: "Brand and cross-border teams producing content",
+      },
+      {
+        name: "ManageEngine operations and security",
+        body: "IT service management, logs, and security operations. Trial first, then decide whether to package.",
+        anchor: "Trial 1–2 products first; the 30-day window follows vendor rules",
+        fit: "IT service firms and companies that need an operations and security baseline",
+      },
+      {
+        name: "Harnix infrastructure",
+        body: "A lightweight runtime, built for fast start and extension, and usable in constrained development environments. Performance figures follow product documents and measured tests.",
+        anchor: "Product documents: prompt tokens −63%, peak memory about 1/13",
+        fit: "Engineering teams that need a controllable AI runtime",
+      },
+      {
+        name: "Our compute and models",
+        body: "H200 for training and inference, B300 for higher-spec inference, RTX 5090 for multi-GPU workstations, plus help settling model APIs.",
+        anchor: "Inquiry only. Batch prices are not published",
+        fit: "Teams that need to lease or buy GPUs, or settle model interfaces together",
+      },
+      {
+        name: "Ruoran productivity tools",
+        body: "MuseTerm, WillDeep, some.im, and other local-first tools. AI is built in and does not force a network connection.",
+        anchor: "Data can stay on the device",
+        fit: "People and small teams sensitive to data leaving the device",
+      },
+      {
+        name: "Datou AI hardware",
+        body: "AI displays, portable screens, and frames. Production and channel status follow the current written note.",
+        anchor: "AI license preloaded on hardware",
+        fit: "Hardware brands that want AI capability on the device",
+      },
+    ],
     items: [
       {
         title: "Compute and model-API brokerage",
@@ -624,12 +763,85 @@ export const en: Dictionary = {
     },
   },
   industries: {
-    title: "Industries & scenarios",
-    sub: "Go deep on priority industries, advance core scenarios steadily, expand compute and model services, and extend elsewhere with intent.",
+    title: "How to choose",
+    sub: "Match the client type first, then the entry point and the later expansion. Pilot scope, owner, and acceptance metrics are agreed in writing before work starts.",
     items: [
       {
-        title: "Compute and foundation-model services",
+        title: "Manufacturers",
         priority: "primary",
+        persona: "Teams that want AI in the shop and the plan, not a platform nobody will run.",
+        scenarios: [
+          "Start: a manufacturing agent or a single-department pilot",
+          "Next: scheduling, manufacturing execution, and system connectors",
+          "A shop-floor problem such as cutting or a production board is enough to begin",
+        ],
+        problems: [
+          "Experienced scheduling is hard to reproduce",
+          "Shop-floor progress is opaque",
+          "Pilots lack an operating metric that can be accepted",
+        ],
+      },
+      {
+        title: "Cross-border brands",
+        priority: "primary",
+        persona: "Products have to go overseas, while classification, policy, and follow-up sit in different roles.",
+        scenarios: [
+          "Start: cross-border compliance, beginning with classification and policy matching",
+          "Next: multi-account content production",
+          "Later: service and customer follow-up",
+        ],
+        problems: [
+          "Compliance judgment depends on people reading policy by hand",
+          "Content production and placement lack a return loop",
+          "Inbound inquiries are not followed through",
+        ],
+      },
+      {
+        title: "Education and retail",
+        priority: "primary",
+        persona: "Prove the method in one campus or one store before copying it at headquarters.",
+        scenarios: [
+          "Start: a training platform or a commerce mini-program",
+          "Next: headquarters templates",
+          "Later: follow-up and customer operations",
+        ],
+        problems: [
+          "Store workflows and headquarters rules do not match",
+          "Commerce and service touchpoints are split",
+          "There is no operating template that can be copied",
+        ],
+      },
+      {
+        title: "IT service firms",
+        priority: "primary",
+        persona: "Teams that need operations and security products they can trial and later package, not a one-shot purchase.",
+        scenarios: [
+          "Start: trial 1–2 operations and security products",
+          "Next: package log, access, and security lines",
+        ],
+        problems: [
+          "Too many tools, inconsistent figures",
+          "Security and operations data are hard to relate",
+          "Purchases lack a real-environment trial",
+        ],
+      },
+      {
+        title: "Hardware brands",
+        priority: "primary",
+        persona: "Brands that want AI on the device, licensed category by category.",
+        scenarios: [
+          "Start: preload AI software on one device line",
+          "Next: license per unit and extend to more categories",
+        ],
+        problems: [
+          "Hardware supply and software licensing are not confirmed separately",
+          "Minimum quantity and delivery cadence are unclear",
+          "Prototype, production, and channel status get mixed together",
+        ],
+      },
+      {
+        title: "Compute and foundation-model services",
+        priority: "core",
         persona:
           "AI companies, research institutions, and overseas-facing teams that need training / inference compute or access to domestic and overseas foundation-model APIs.",
         scenarios: [
@@ -645,25 +857,8 @@ export const en: Dictionary = {
         ],
       },
       {
-        title: "Smart manufacturing transformation",
-        priority: "primary",
-        persona:
-          "Manufacturers with a digital baseline who want AI embedded in production and operations—not parked in a pilot corner.",
-        scenarios: [
-          "Production planning and exception response",
-          "Quality inspection and process assistance",
-          "Supply-chain coordination and inventory support",
-          "Shop-floor knowledge capture and assistants",
-        ],
-        problems: [
-          "Siloed systems that cannot support decisions",
-          "Generic software that ignores process reality",
-          "Many pilots, few KPI closed loops",
-        ],
-      },
-      {
-        title: "Public & enterprise digital transformation",
-        priority: "primary",
+        title: "Public services and institutions",
+        priority: "core",
         persona:
           "Large public-service and institutional organizations that require stability, compliance, and auditable long-term construction.",
         scenarios: [
@@ -742,7 +937,7 @@ export const en: Dictionary = {
   },
   cases: {
     title: "Case studies",
-    sub: "From shop-floor nesting, trade documents, and local hiring to import-trade operations, as well as knowledge, contact-center, and case-handling systems in public services.",
+    sub: "Read each project as entry, closed loop, and later expansion. Cases are anonymized. Outcomes follow each project’s acceptance criteria.",
     labels: {
       challenge: "Background & challenge",
       approach: "How we engaged",
@@ -757,6 +952,10 @@ export const en: Dictionary = {
       publicTitle: "Public services",
       publicLead:
         "Emergency knowledge services, intelligent contact centers, and consumer-protection case handling for government operations.",
+      entry: "Where it started",
+      loop: "How the loop closed",
+      expand: "What could expand",
+      metricNote: "Outcome figures follow each project’s acceptance criteria. They are not a promise for other clients.",
       stage: "Current stage",
       stageNames: [
         "Stage 1 · Paid validation",
@@ -770,6 +969,11 @@ export const en: Dictionary = {
         format: "full",
         group: "enterprise",
         featured: true,
+        path: {
+          entry: "Start from the operating chain of contracts, containers, inventory, and settlement, and make each role’s work traceable.",
+          loop: "Put pricing, customs, treasury ledgers, and operation traces on the same chain.",
+          expand: "Once the main chain runs, add cross-border compliance checks and more operating monitors.",
+        },
         title: "Import-trade full-chain management platform",
         industry: "Bulk-commodity trade",
         summary:
@@ -878,6 +1082,11 @@ export const en: Dictionary = {
         format: "brief",
         group: "enterprise",
         featured: true,
+        path: {
+          entry: "Start from shop-floor cutting, and get a nesting plan and a production board running first.",
+          loop: "Orders and sheet constraints become a computable cutting plan, with progress on the board.",
+          expand: "After the proof, connect a manufacturing agent and a fuller scheduling and execution stack.",
+        },
         title: "Shop-floor AI nesting and cutting",
         industry: "Smart manufacturing / SME",
         summary:
@@ -966,6 +1175,11 @@ export const en: Dictionary = {
         format: "full",
         group: "public",
         featured: true,
+        path: {
+          entry: "Start from intake and routing of complaints, and cut duplicate entry across systems.",
+          loop: "Handling, return, quality checks, and risk alerts sit on the same closed loop.",
+          expand: "Once the loop is stable, extend omnichannel service and more public-service scenes.",
+        },
         title: "Integrated internet consumer-protection handling",
         industry: "Market regulation / public-sector digital",
         summary:
@@ -1126,7 +1340,7 @@ export const en: Dictionary = {
       name: "Name",
       email: "Email",
       company: "Company / organization",
-      message: "Briefly describe your need or background",
+      message: "Describe one time-consuming workflow, the anonymized samples you can share, and the acceptance metrics you care about",
       submit: "Submit",
       sending: "Sending…",
       success: "Thanks—we received your message and will be in touch soon.",
@@ -1140,7 +1354,7 @@ export const en: Dictionary = {
   },
   footer: {
     blurb:
-      "Glorion Intelligence — an on-site partner for AI and digital transformation, and a broker for compute hardware and foundation-model APIs.",
+      "Glorion Intelligence — business consulting and technical delivery for enterprise AI. Start from one concrete problem and prove the effect in 30 days.",
     rights: "© Glorion Intelligence. All rights reserved.",
   },
 };

@@ -20,6 +20,7 @@ export type CaseStudy = {
   format?: "full" | "brief";
   group?: "enterprise" | "public";
   featured?: boolean;
+  path?: { entry: string; loop: string; expand: string };
   stage?: {
     current: 1 | 2 | 3;
     note: string;
@@ -113,6 +114,13 @@ export type Dictionary = {
       title: string;
       body: string;
     };
+    products: {
+      eyebrow: string;
+      title: string;
+      sub: string;
+      cta: string;
+      families: { name: string; units: string; body: string }[];
+    };
     compute: {
       eyebrow: string;
       title: string;
@@ -174,6 +182,18 @@ export type Dictionary = {
   solutions: {
     title: string;
     sub: string;
+    supplyTitle: string;
+    supplyBody: string;
+    metricNote: string;
+    familiesTitle: string;
+    familiesSub: string;
+    families: { name: string; units: string; body: string; href?: string }[];
+    deliveryTitle: string;
+    deliverySub: string;
+    deliveries: { code: string; title: string; body: string }[];
+    productsTitle: string;
+    productsSub: string;
+    products: { name: string; body: string; anchor: string; fit: string }[];
     items: {
       title: string;
       badge?: string;
@@ -261,6 +281,10 @@ export type Dictionary = {
       enterpriseLead: string;
       publicTitle: string;
       publicLead: string;
+      entry: string;
+      loop: string;
+      expand: string;
+      metricNote: string;
       stage: string;
       stageNames: [string, string, string];
     };

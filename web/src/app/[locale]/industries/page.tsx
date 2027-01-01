@@ -10,11 +10,14 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
-const imageMap: Record<string, string> = {
-  primary: "/images/manufacturing.jpg",
-  core: "/images/trade.jpg",
-  secondary: "/images/hangzhou.jpg",
-};
+function industryImage(title: string) {
+  if (/算力|compute|GPU/i.test(title)) return "/images/hero.jpg";
+  if (/制造|manufactur/i.test(title)) return "/images/manufacturing.jpg";
+  if (/跨境|贸易|trade|cross-border/i.test(title)) return "/images/trade.jpg";
+  if (/政企|public|government|institution/i.test(title)) return "/images/government.jpg";
+  if (/硬件|hardware/i.test(title)) return "/images/collaboration.jpg";
+  return "/images/hangzhou.jpg";
+}
 
 export async function generateMetadata({ params }: Props) {
   const { locale: raw } = await params;
@@ -30,19 +33,19 @@ export default async function IndustriesPage({ params }: Props) {
   const labels =
     raw === "zh"
       ? {
-          persona: "典型客户画像",
-          scenarios: "常见业务场景",
-          problems: "我们能解决的问题类型",
-          primary: "重点方向",
-          core: "核心场景",
+          persona: "典型客户",
+          scenarios: "首选切入与后续扩展",
+          problems: "常见卡点",
+          primary: "五类客户",
+          core: "持续服务的场景",
           secondary: "延展场景",
         }
       : {
           persona: "Typical clients",
-          scenarios: "Common scenarios",
-          problems: "Problem types we address",
-          primary: "Focus areas",
-          core: "Core scenarios",
+          scenarios: "Entry and later expansion",
+          problems: "Common blockers",
+          primary: "Five client types",
+          core: "Scenes we still serve",
           secondary: "Adjacent",
         };
 
@@ -61,18 +64,12 @@ export default async function IndustriesPage({ params }: Props) {
               <p className="eyebrow">{labels.primary}</p>
             </Reveal>
             <div className="mt-6 space-y-6">
-              {primary.map((item, idx) => (
+              {primary.map((item) => (
                 <Reveal key={item.title}>
                   <article className="panel grid overflow-hidden lg:grid-cols-[0.9fr_1.1fr]">
                     <div className="relative min-h-[220px]">
                       <Image
-                        src={
-                          /算力|compute/i.test(item.title)
-                            ? "/images/hero.jpg"
-                            : idx === 0 || /制造|manufacturing/i.test(item.title)
-                              ? "/images/manufacturing.jpg"
-                              : "/images/government.jpg"
-                        }
+                        src={industryImage(item.title)}
                         alt=""
                         fill
                         className="object-cover"
@@ -128,7 +125,7 @@ export default async function IndustriesPage({ params }: Props) {
                   <article className="panel h-full p-6 sm:p-7">
                     <div className="relative mb-5 aspect-[16/9] overflow-hidden rounded-[var(--radius-sm)]">
                       <Image
-                        src={imageMap.core}
+                        src={industryImage(item.title)}
                         alt=""
                         fill
                         className="object-cover"
@@ -177,8 +174,8 @@ export default async function IndustriesPage({ params }: Props) {
         locale={raw}
         title={dict.sectionCta.title}
         sub={dict.sectionCta.sub}
-        primaryLabel={dict.cta.consult}
-        primaryHref="/contact?intent=client"
+        primaryLabel={dict.cta.pilot}
+        primaryHref="/contact?intent=pilot&from=industries"
         secondaryLabel={dict.cta.viewCase}
         secondaryHref="/cases"
         eventSource="industries"

@@ -46,6 +46,46 @@ function ApplicableChips({ items }: { items: string[] }) {
   );
 }
 
+function CasePath({
+  item,
+  dict,
+  compact = false,
+}: {
+  item: CaseStudy;
+  dict: Dictionary;
+  compact?: boolean;
+}) {
+  if (!item.path) return null;
+  return (
+    <div className={`mt-6 grid gap-4 ${compact ? "" : "sm:grid-cols-3"}`}>
+      <div>
+        <h4 className="text-sm font-semibold text-[var(--teal)]">
+          {dict.cases.labels.entry}
+        </h4>
+        <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
+          {item.path.entry}
+        </p>
+      </div>
+      <div>
+        <h4 className="text-sm font-semibold text-[var(--teal)]">
+          {dict.cases.labels.loop}
+        </h4>
+        <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
+          {item.path.loop}
+        </p>
+      </div>
+      <div>
+        <h4 className="text-sm font-semibold text-[var(--teal)]">
+          {dict.cases.labels.expand}
+        </h4>
+        <p className="mt-2 text-sm leading-relaxed text-[var(--ink-soft)]">
+          {item.path.expand}
+        </p>
+      </div>
+    </div>
+  );
+}
+
 function DiscussLink({
   locale,
   itemId,
@@ -85,6 +125,7 @@ function FullCase({
       <p className="mt-4 max-w-3xl text-sm text-[var(--ink-soft)]">
         {item.summary}
       </p>
+      <CasePath item={item} dict={dict} />
 
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <div>
@@ -116,6 +157,9 @@ function FullCase({
             {dict.cases.labels.results}
           </h4>
           <HighlightList items={item.results} />
+          <p className="mt-3 text-xs text-[var(--ink-muted)]">
+            {dict.cases.labels.metricNote}
+          </p>
         </div>
       </div>
 
@@ -196,6 +240,7 @@ function BriefCase({
       <p className="mt-3 flex-1 text-sm leading-relaxed text-[var(--ink-soft)]">
         {item.summary}
       </p>
+      <CasePath item={item} dict={dict} compact />
       {item.highlights && item.highlights.length > 0 ? (
         <div className="mt-5">
           <h4 className="text-sm font-semibold text-[var(--teal)]">
@@ -232,6 +277,13 @@ export default async function CasesPage({ params }: Props) {
   return (
     <>
       <PageHero title={dict.cases.title} sub={dict.cases.sub} />
+      <section className="section-tight border-b border-[var(--line)]">
+        <div className="container">
+          <p className="max-w-3xl text-sm text-[var(--ink-muted)]">
+            {dict.cases.labels.metricNote}
+          </p>
+        </div>
+      </section>
       <section className="section">
         <div className="container space-y-16">
           <div>
@@ -281,8 +333,8 @@ export default async function CasesPage({ params }: Props) {
         locale={raw}
         title={dict.sectionCta.title}
         sub={dict.sectionCta.sub}
-        primaryLabel={dict.cta.consult}
-        primaryHref="/contact?intent=client"
+        primaryLabel={dict.cta.pilot}
+        primaryHref="/contact?intent=pilot&from=cases"
         secondaryLabel={dict.sectionCta.secondaryAbout}
         secondaryHref="/about#methodology"
         eventSource="cases"

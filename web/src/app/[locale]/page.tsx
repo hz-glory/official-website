@@ -63,7 +63,7 @@ export default async function HomePage({ params }: Props) {
               {dict.home.hero.primaryCta}
             </Link>
             <Link
-              href={localePath(locale, "/about#methodology")}
+              href={localePath(locale, "/solutions")}
               className="btn btn-secondary !border-[rgba(255,248,240,0.35)] !text-[#fff8f0] hover:!border-[#fff8f0]"
             >
               {dict.home.hero.secondaryCta}
@@ -104,6 +104,41 @@ export default async function HomePage({ params }: Props) {
           <Reveal>
             <PilotFacts facts={dict.home.pilot.facts} className="mt-10" />
           </Reveal>
+        </div>
+      </section>
+
+      <section className="section border-b border-[var(--line)]">
+        <div className="container">
+          <Reveal>
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <p className="eyebrow">{dict.home.products.eyebrow}</p>
+                <h2 className="heading mt-3 text-3xl sm:text-4xl">
+                  {dict.home.products.title}
+                </h2>
+                <p className="lead mt-4">{dict.home.products.sub}</p>
+              </div>
+              <Link
+                href={localePath(locale, "/solutions")}
+                className="text-sm font-semibold text-[var(--teal)]"
+              >
+                {dict.home.products.cta} →
+              </Link>
+            </div>
+          </Reveal>
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            {dict.home.products.families.map((family) => (
+              <Reveal key={family.name}>
+                <article className="panel flex h-full flex-col p-5">
+                  <p className="text-xs font-semibold tracking-wide text-[var(--orange)]">
+                    {family.units}
+                  </p>
+                  <h3 className="serif mt-2 text-lg font-semibold">{family.name}</h3>
+                  <p className="mt-2 text-sm text-[var(--ink-soft)]">{family.body}</p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -328,6 +363,28 @@ export default async function HomePage({ params }: Props) {
                   <p className="mt-3 flex-1 text-sm text-[var(--ink-soft)]">
                     {item.summary}
                   </p>
+                  {item.path ? (
+                    <dl className="mt-4 space-y-2 text-sm text-[var(--ink-soft)]">
+                      <div>
+                        <dt className="font-semibold text-[var(--teal)]">
+                          {dict.cases.labels.entry}
+                        </dt>
+                        <dd className="mt-1">{item.path.entry}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-semibold text-[var(--teal)]">
+                          {dict.cases.labels.loop}
+                        </dt>
+                        <dd className="mt-1">{item.path.loop}</dd>
+                      </div>
+                      <div>
+                        <dt className="font-semibold text-[var(--teal)]">
+                          {dict.cases.labels.expand}
+                        </dt>
+                        <dd className="mt-1">{item.path.expand}</dd>
+                      </div>
+                    </dl>
+                  ) : null}
                   <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
                     <Link
                       href={localePath(locale, `/cases#${item.id}`)}
