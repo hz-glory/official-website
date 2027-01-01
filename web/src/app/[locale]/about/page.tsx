@@ -117,6 +117,37 @@ export default async function AboutPage({ params }: Props) {
         </div>
       </section>
 
+      <section className="section">
+        <div className="container">
+          <Reveal>
+            <p className="eyebrow">{raw === "zh" ? "合作" : "How we work"}</p>
+            <h2 className="heading mt-3 text-3xl sm:text-4xl">{dict.home.growth.title}</h2>
+            <p className="lead mt-4">{dict.home.growth.sub}</p>
+          </Reveal>
+          <div className="mt-10 grid gap-4 md:grid-cols-3">
+            {dict.home.growth.stages.map((stage, i) => (
+              <Reveal key={stage.title}>
+                <article className="panel h-full p-6">
+                  <p className="mono text-xs text-[var(--teal)]">
+                    {raw === "zh" ? `阶段 ${i + 1}` : `Stage ${i + 1}`}
+                  </p>
+                  <h3 className="serif mt-3 text-xl font-semibold">{stage.title}</h3>
+                  <p className="mt-2 text-xs font-medium text-[var(--orange)]">
+                    {stage.period}
+                  </p>
+                  <p className="mt-4 text-sm text-[var(--ink-soft)]">{stage.body}</p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+          <Reveal>
+            <p className="mt-6 max-w-3xl text-sm text-[var(--ink-muted)]">
+              {dict.home.growth.note}
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
       <section id="team" className="section">
         <div className="container">
           <Reveal>
@@ -162,8 +193,8 @@ export default async function AboutPage({ params }: Props) {
         locale={raw}
         title={dict.sectionCta.title}
         sub={dict.sectionCta.sub}
-        primaryLabel={dict.cta.consult}
-        primaryHref="/contact?intent=client"
+        primaryLabel={dict.cta.pilot}
+        primaryHref="/contact?intent=pilot&from=about"
         secondaryLabel={dict.sectionCta.secondaryAbout}
         secondaryHref="/about#methodology"
         eventSource="about"
