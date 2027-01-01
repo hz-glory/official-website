@@ -17,13 +17,13 @@ export const en: Dictionary = {
     { href: "/solutions", label: "Products" },
     { href: "/pilot", label: "30-Day Pilot" },
     { href: "/compute", label: "Compute & APIs" },
-    { href: "/industries", label: "How to choose" },
+    { href: "/industries", label: "Selection guide" },
     { href: "/cases", label: "Case Studies" },
     { href: "/careers", label: "Careers" },
     { href: "/contact", label: "Contact" },
   ],
   cta: {
-    consult: "Book a diagnostic consult",
+    consult: "Request a diagnostic consultation",
     methodology: "Our methodology",
     contact: "Contact us",
     careers: "Join us",
@@ -33,35 +33,35 @@ export const en: Dictionary = {
     backHome: "Back to home",
     discussCase: "Discuss a similar project",
     compute: "Inquire about compute",
-    inquiry: "Fill the procurement form",
+    inquiry: "Complete the procurement form",
     guide: "View trading guide",
     more: "More",
     pilot: "Apply for the 30-day pilot",
   },
   sectionCta: {
-    title: "Start with one concrete problem",
-    sub: "Bring one time-consuming workflow and a batch of anonymized samples. We first agree the pilot scope, owner, and acceptance metrics, then start a 30-day free pilot. Expand only if it meets the bar. There is no obligation to continue.",
+    title: "Begin with one concrete business problem",
+    sub: "Please provide one time-consuming workflow and a set of anonymized samples. We first confirm the pilot scope, owner, and acceptance metrics, then start a 30-day free pilot. Expansion is considered only after acceptance. If the criteria are not met, there is no obligation to continue.",
     secondaryAbout: "Read the FDE methodology",
   },
   home: {
     hero: {
       brand: "Glorion Intelligence",
       headline: "Business consulting and technical delivery, in one enterprise AI team",
-      sub: "Start from one concrete business problem and prove the effect in 30 days. Success is improvement in efficiency, cost, and quality—not a software handoff. One problem, 30 days, a $0 pilot: agree quantitative acceptance first, then decide whether to expand.",
+      sub: "Start from one concrete business problem and validate the outcome over 30 days. Success is measured by improvements in efficiency, cost, and quality, rather than by a software handoff alone. One business problem, 30 days, and a no-cost pilot: agree quantitative acceptance criteria first, then decide whether to expand.",
       primaryCta: "Apply for the 30-day free pilot",
-      secondaryCta: "See products and delivery modes",
+      secondaryCta: "View products and delivery modes",
     },
     pain: {
-      title: "Three familiar dead ends",
-      sub: "Most digital investments fail to become business results. The bottleneck is rarely “more technology.”",
+      title: "Three common constraints",
+      sub: "Many digital investments do not become operating results. The constraint is rarely a shortage of technology.",
       items: [
         {
           title: "Traditional outsourcing ships deliverables, not outcomes",
-          body: "Acceptance closes the project. Whether the system is used—and whether performance improves—is someone else’s problem.",
+          body: "Acceptance closes the project. Whether the system is used, and whether performance improves, often sits outside the vendor’s accountability.",
         },
         {
           title: "Generic products ignore real workflows",
-          body: "SaaS and foundation-model tools struggle to fit concrete processes and messy data, so they stall after launch.",
+          body: "SaaS and foundation-model tools often struggle to fit concrete processes and imperfect data, and therefore stall after launch.",
         },
         {
           title: "Internal teams want change, but lack a closed loop",
@@ -71,7 +71,7 @@ export const en: Dictionary = {
     },
     method: {
       title: "The FDE four-step loop",
-      sub: "Our own forward-deployed team works on site. Consulting and delivery stay together. Quantitative acceptance is agreed before the work starts.",
+      sub: "Our forward-deployed team works on site, with consulting and delivery in one engagement. Quantitative acceptance criteria are agreed before implementation begins.",
       steps: [
         {
           title: "Diagnose",
@@ -79,29 +79,29 @@ export const en: Dictionary = {
         },
         {
           title: "Co-build on site",
-          body: "Engineers work in the field and design the approach with the operators.",
+          body: "Engineers work on site and design the approach with the operating team.",
         },
         {
           title: "Iterate in the field",
-          body: "Collect real usage feedback. If results drift, tighten access first.",
+          body: "Collect operational feedback. If results deviate, access is tightened first to control risk.",
         },
         {
           title: "Accept on results",
-          body: "Check efficiency, cost, and quality. Keep what works, then adjust the plan.",
+          body: "Review efficiency, cost, and quality. Retain effective methods, then adjust the plan.",
         },
       ],
     },
     capabilities: {
-      title: "How capability grows",
+      title: "Capability progression",
       sub: "From compute and models, through consulting, custom build, and operations, to reusable industry products.",
       items: [
         {
           title: "Compute and models",
-          body: "Lease or buy RTX 5090, H200, and B300, and help settle domestic and overseas model APIs—so compute, models, applications, and delivery stay in one loop.",
+          body: "Lease or purchase RTX 5090, H200, and B300, and assist with domestic and overseas model-API settlement, so compute, models, applications, and delivery remain in one loop.",
         },
         {
           title: "Business and technology consulting",
-          body: "Start from one concrete problem and align goals, data, and an acceptance bar that can be checked.",
+          body: "Start from one concrete problem and align goals, data, and acceptance criteria that can be verified.",
         },
         {
           title: "Custom development",
@@ -109,7 +109,7 @@ export const en: Dictionary = {
         },
         {
           title: "Long-term operations and iteration",
-          body: "After launch, keep iterating against operating metrics and leave the working method on site.",
+          body: "After launch, continue iterating against operating metrics and embed effective methods in the operating environment.",
         },
         {
           title: "Industry productization",
@@ -118,8 +118,8 @@ export const en: Dictionary = {
       ],
     },
     industries: {
-      title: "Where to start",
-      sub: "Five common client types each have a first entry point. Pilot one place, then expand only after acceptance.",
+      title: "Typical clients and entry paths",
+      sub: "Five common client types each have a preferred entry point. Begin with a scoped pilot, then expand according to acceptance results.",
       primary: [
         {
           title: "Manufacturers",
@@ -146,20 +146,20 @@ export const en: Dictionary = {
     },
     cases: {
       title: "Selected cases",
-      sub: "See where each project started, how the loop closed, and what could expand next. Outcomes follow each project’s acceptance criteria.",
+      sub: "Each project is presented by entry point, closed-loop path, and subsequent expansion. Outcomes follow the acceptance criteria of that project.",
     },
     growth: {
-      title: "How we work together",
-      sub: "A free pilot proves the effect. Expansion is decided by the result. There is no obligation to continue.",
+      title: "Engagement model",
+      sub: "A free pilot validates the outcome. Expansion is decided by the result. There is no obligation to continue.",
       stages: [
         {
-          title: "Paid proof on the live problem",
-          body: "After a successful 30-day free pilot, use 1–3 months to prove the approach solves the field problem.",
+          title: "Paid validation of the operating problem",
+          body: "After a successful 30-day free pilot, use 1–3 months to confirm that the approach addresses the operating problem.",
           period: "1–3 months",
         },
         {
-          title: "Turn the method into a system",
-          body: "Freeze what works into tools the team can keep using, and reuse it in more departments.",
+          title: "Institutionalize the method as a system",
+          body: "Convert effective methods into systems the team can continue to use, and reuse them across more departments.",
           period: "3–6 months",
         },
         {
@@ -168,7 +168,7 @@ export const en: Dictionary = {
           period: "After 6 months",
         },
       ],
-      note: "The next stage starts only when the agreed metrics are met. The calendar does not advance it automatically.",
+      note: "The next stage begins only when the agreed metrics are met. Timing alone does not advance the engagement.",
     },
     trust: {
       title: "Team & technical judgment",
@@ -181,12 +181,12 @@ export const en: Dictionary = {
     },
     outlook: {
       title: "Why this moment",
-      body: "Foundation models lowered the cost of building intelligent features. The hard part remains embedding capability into workflows and sustaining operating results. The forward-deployed model closes the gap between field understanding, engineering, and KPI accountability; matching compute hardware and model APIs determines whether training and inference can run on time and through compliant channels. The window is open—repeatable methods and resource coordination decide who can turn deep projects into scalable assets.",
+      body: "Foundation models have lowered the cost of building intelligent features. The remaining difficulty is embedding capability into workflows and sustaining operating results. The forward-deployed model closes the gap among field understanding, engineering, and KPI accountability. Matching compute hardware and model APIs determines whether training and inference can run on time and through compliant channels. Repeatable methods and resource coordination determine whether deep projects can become scalable assets.",
     },
     products: {
       eyebrow: "Product system",
       title: "One interface, eight product families",
-      sub: "Glorion’s own work, plus partner and open-source capability. Clients meet one interface. FDE engineers deliver it. You do not have to assemble vendors yourself.",
+      sub: "Glorion’s own capability, together with partner and open-source offerings. Clients work through one interface, delivered by FDE engineers, without assembling multiple vendors independently.",
       cta: "View products",
       families: [
         { name: "Agent platforms and delivery", units: "11 units", body: "Our industry agents, plus partner agent platforms." },
@@ -202,16 +202,16 @@ export const en: Dictionary = {
     compute: {
       eyebrow: "New offering",
       title: "Compute brokerage: hardware and model APIs",
-      body: "Public hardware is RTX 5090, H200, and B300, available to lease or buy. This page does not list batches or prices. Send the inquiry form and we follow up on specs, budget, and timing.",
-      primaryCta: "Open the inquiry form",
+      body: "Public hardware models are RTX 5090, H200, and B300, available to lease or purchase. This page does not publish batches or prices. Please submit the inquiry form, and we will confirm specifications, budget, and timing in writing.",
+      primaryCta: "Submit the inquiry form",
       secondaryCta: "Inquire about compute",
       pills: ["RTX 5090", "H200", "B300", "Lease / purchase"],
     },
     pilot: {
       eyebrow: "30-day free pilot",
-      title: "Let’s build something together—before you commit to a contract",
-      tagline: "Build trust through delivery, not just promises.",
-      body: "One month. No cost. A scoped engineering pilot. We can work alongside your team, take on specific development tasks, or deliver a well-defined pilot project. If you are satisfied, we can explore a longer partnership. There is no obligation to continue.",
+      title: "Complete a scoped delivery before deciding on a contract",
+      tagline: "Trust is established through delivery.",
+      body: "A one-month, no-cost engineering pilot with a defined scope. We can work with the client’s existing team or deliver a clearly bounded pilot project. If the outcome is satisfactory, a longer partnership can be discussed. There is no obligation to continue.",
       primaryCta: "Apply for the 30-day pilot",
       secondaryCta: "See the full program",
       facts: [
@@ -222,13 +222,13 @@ export const en: Dictionary = {
       ],
     },
     finalCta: {
-      title: "Bring one concrete problem",
-      sub: "Prepare one time-consuming workflow and a batch of anonymized samples. We first agree scope, owner, and acceptance metrics, then start the 30-day free pilot.",
+      title: "Begin with one concrete business problem",
+      sub: "Please prepare one time-consuming workflow and a set of anonymized samples. We first agree the pilot scope, owner, and acceptance metrics, then start the 30-day free pilot.",
       items: [
         {
           label: "30-Day Pilot",
           href: "/contact?intent=pilot&from=home-final",
-          desc: "One problem, 30 days, a $0 pilot",
+          desc: "One business problem, 30 days, no-cost pilot",
         },
         {
           label: "Client inquiry",
@@ -252,9 +252,9 @@ export const en: Dictionary = {
     title: "30-Day Engineering Pilot Program",
     sub: "Validate the partnership with a scoped free pilot before entering a commercial contract.",
     eyebrow: "30-Day Engineering Pilot",
-    tagline: "Build trust through delivery, not just promises.",
+    tagline: "Trust is established through delivery.",
     intro:
-      "Start from one concrete business problem. Bring one time-consuming workflow and a batch of anonymized samples. We first agree the pilot scope, owner, and acceptance metrics, then run a 30-day, $0 pilot. Expand only if it meets the bar. There is no obligation to continue.",
+      "Start from one concrete business problem. Please provide one time-consuming workflow and a set of anonymized samples. We first agree the pilot scope, owner, and acceptance metrics, then run a 30-day, no-cost pilot. Expansion is considered only after acceptance. If the criteria are not met, there is no obligation to continue.",
     factsTitle: "Pilot framework",
     facts: [
       { label: "Pilot length", value: "30 Days" },
@@ -263,7 +263,7 @@ export const en: Dictionary = {
       { label: "Follow-on contract", value: "No obligation" },
     ],
     servicesTitle: "Technical services available",
-    servicesSub: "Pick one or more capabilities for a scoped pilot with clear success criteria.",
+    servicesSub: "Select one or more capabilities for a scoped pilot, and confirm the success criteria before work begins.",
     services: [
       {
         title: "Software Engineering",
@@ -283,7 +283,7 @@ export const en: Dictionary = {
       },
     ],
     processTitle: "How the pilot works",
-    processSub: "Less interviewing, more building—and real results you can review.",
+    processSub: "Reduce lengthy evaluation and judge long-term fit through delivered results.",
     process: [
       {
         title: "Discovery & Requirements",
@@ -308,22 +308,22 @@ export const en: Dictionary = {
     ],
     teamTitle: "Who you work with",
     teamBody:
-      "Our team includes experienced engineers from Alibaba and other leading technology companies in China, with deep expertise in software engineering, system architecture, cloud infrastructure, and AI solutions. We aim to serve clients worldwide with high-quality engineering—less interviewing, more building.",
+      "Our team includes experienced engineers from Alibaba and other leading technology companies in China, with expertise in software engineering, system architecture, cloud infrastructure, and AI solutions. We aim to serve clients worldwide with high-quality engineering, establishing trust through delivery rather than a prolonged interview process.",
     referralTitle: "Referrals welcome",
     referralBody:
-      "If someone in your network needs engineering talent or a reliable development partner, introduce us. We offer referral rewards and preferential pricing for follow-on collaborations.",
-    ctaTitle: "Let’s build something together",
-    ctaSub: "Bring one time-consuming workflow and a batch of anonymized samples. We first agree scope, owner, and acceptance metrics. Expand only if the bar is met. There is no obligation to continue.",
+      "Organizations that wish to introduce teams seeking engineering talent or a development partner are welcome to do so. Referral rewards and preferential terms are available for subsequent formal engagements.",
+    ctaTitle: "Start a pilot assessment",
+    ctaSub: "Please provide one time-consuming workflow and a set of anonymized samples. We first confirm the pilot scope, owner, and acceptance metrics. Expansion is considered only after acceptance. If the criteria are not met, there is no obligation to continue.",
   },
   about: {
     title: "About Glorion",
-    sub: "We choose to work on site—not to hand over a system manual from afar.",
+    sub: "We work on site, with consulting and delivery held in the same accountability loop.",
     story: {
       title: "Story & vision",
       paragraphs: [
-        "Glorion Intelligence started from a simple conviction: digital and AI programs should not end at “go-live acceptance.” Too many systems fade after the contract closes, while business teams never see KPI movement.",
+        "Glorion Intelligence was founded on the view that digital and AI programs should not end at go-live acceptance. Many systems become unused after the contract closes, while business teams see little movement in operating metrics.",
         "We chose the Forward Deployed Engineer model over classic outsourcing or a pure product-only path—because effective intelligence happens in the client’s operating reality: workflows, data quality, and how people collaborate.",
-        "Our vision is to be a trusted long-term partner: start from one concrete business problem, prove the effect in 30 days, then decide by operating metrics whether to expand. Success is improvement in efficiency, cost, and quality—not a software handoff.",
+        "Our vision is to be a trusted long-term partner: start from one concrete business problem, prove the effect in 30 days, then decide by operating metrics whether to expand. Success is improvement in efficiency, cost, and quality, rather than a software handoff alone.",
         "Alongside on-site intelligence delivery, we now broker compute resources: matching RTX 5090, H200, and B300 for lease or purchase, plus domestic and overseas foundation-model APIs, and coordinating specification confirmation, contracting, and delivery.",
       ],
     },
@@ -333,24 +333,24 @@ export const en: Dictionary = {
         "The FDE model became widely known through practices associated with firms such as Palantir: engineers embed with clients and unite business understanding with technical delivery. Glorion localizes this approach for institutional and industrial contexts in China.",
       palantir: {
         title: "Reference: Forward Deployed Engineers",
-        body: "Unlike remote feature delivery, forward deployment emphasizes co-creation on site—engineers learn the business language; operators join technical trade-offs; iteration follows real usage. We treat this as a method reference, not a slogan.",
+        body: "Forward deployment emphasizes co-creation on site: engineers learn the business language, operators join technical trade-offs, and iteration follows real usage. We treat this as a method reference.",
       },
       local: {
         title: "How Glorion practices it locally",
         points: [
-          "Our own FDE team works on site, with consulting and delivery in one group",
-          "Quantitative acceptance is agreed first, then checked against efficiency, cost, and quality",
-          "If field results drift, access is tightened before the method is widened",
-          "We can also take FDE-style work on partner platforms such as Soiawork and Gravity",
+          "Our FDE team works on site, with consulting and delivery in one engagement",
+          "Quantitative acceptance is agreed first, then reviewed against efficiency, cost, and quality",
+          "If operating results deviate, access is tightened before the method is expanded",
+          "We can also undertake FDE engagements on partner platforms such as Soiawork and Gravity",
         ],
       },
       lifecycle: {
         title: "Engagement lifecycle",
         steps: [
-          "Diagnose: map goals and data, then agree measurable acceptance",
-          "Co-build on site: engineers design with the operators",
-          "Iterate in the field: collect real feedback; tighten access if results drift",
-          "Accept on results: check efficiency, cost, and quality, then keep what works",
+          "Diagnose: clarify goals and data, then agree measurable acceptance criteria",
+          "Co-build on site: engineers design with the operating team",
+          "Iterate on site: collect operational feedback and tighten access if results deviate",
+          "Accept on results: review efficiency, cost, and quality, then retain effective methods",
         ],
       },
     },
@@ -392,7 +392,7 @@ export const en: Dictionary = {
     },
     committee: {
       title: "Technical committee",
-      body: "Our technical committee reviews critical architecture choices, AI roadmaps, and major technical risks. The goal is not spectacle—it is ensuring every investment can survive field validation and long-term evolution.",
+      body: "Our technical committee reviews critical architecture choices, AI roadmaps, and major technical risks. The purpose is to ensure that each investment can withstand field validation and long-term evolution.",
     },
   },
   solutions: {
@@ -400,11 +400,11 @@ export const en: Dictionary = {
     sub: "Eight product families and about 100 sellable units. Clients meet one interface. FDE engineers deliver it. Specs, price, and timing are confirmed in writing.",
     supplyTitle: "A 1+8 supply structure",
     supplyBody:
-      "Glorion’s own capability, seven partners, and one open-source project. Clients face one interface, not a pile of vendors. FDE engineers take the chosen capability onto the floor. We can also take FDE-style work on partner platforms.",
+      "Glorion’s own capability, seven partners, and one open-source project. Clients work through one interface rather than coordinating multiple vendors independently. FDE engineers implement the selected capability on site and can also undertake FDE engagements on partner platforms.",
     metricNote:
       "Quantitative notes below come from product documents or past project language. They are for selection only. Each client’s result is judged by that project’s acceptance criteria, and is not a performance promise.",
     familiesTitle: "Eight product families",
-    familiesSub: "Choose a family first, then a delivery mode. Compute and models still go through inquiry.",
+    familiesSub: "Select a product family first, then a delivery mode. Compute and models remain inquiry-based.",
     families: [
       {
         name: "Agent platforms and delivery",
@@ -424,7 +424,7 @@ export const en: Dictionary = {
       {
         name: "IT operations and security",
         units: "38 products",
-        body: "ManageEngine operations and security products. Trial one or two first, then package what you need.",
+        body: "ManageEngine operations and security products. Trial one or two products first, then combine them as required.",
       },
       {
         name: "Productivity tools",
@@ -439,7 +439,7 @@ export const en: Dictionary = {
       {
         name: "Compute and models",
         units: "4 own units",
-        body: "Lease or buy RTX 5090, H200, and B300, and help settle domestic and overseas model APIs. Inquiry only.",
+        body: "Lease or purchase RTX 5090, H200, and B300, and assist with domestic and overseas model-API settlement. Inquiry only.",
         href: "/compute",
       },
       {
@@ -449,7 +449,7 @@ export const en: Dictionary = {
       },
     ],
     deliveryTitle: "Eight delivery modes",
-    deliverySub: "The same family can be bought in more than one way. Confirm the mode before the scope.",
+    deliverySub: "The same product family can follow more than one commercial and delivery mode. Confirm the mode before defining scope.",
     deliveries: [
       { code: "D1", title: "Project delivery", body: "Deliver a pilot or project scope. Acceptance follows the agreed metrics." },
       { code: "D2", title: "Private deploy + license + on-site", body: "Run in the client environment, with licensing and field support." },
@@ -461,7 +461,7 @@ export const en: Dictionary = {
       { code: "D8", title: "Hardware agency + per-unit license", body: "Hardware supply and software licensing are confirmed separately, then extended per unit." },
     ],
     productsTitle: "Core products",
-    productsSub: "Each card keeps only what selection needs. Our industry agents start by working with existing systems, not by replacing them first.",
+    productsSub: "The information below is for selection. Our industry agents are designed to work with existing systems, rather than requiring those systems to be replaced first.",
     products: [
       {
         name: "Our industry agents",
@@ -495,7 +495,7 @@ export const en: Dictionary = {
       },
       {
         name: "ManageEngine operations and security",
-        body: "IT service management, logs, and security operations. Trial first, then decide whether to package.",
+        body: "IT service management, logs, and security operations. Trial first, then decide whether to combine products.",
         anchor: "Trial 1–2 products first; the 30-day window follows vendor rules",
         fit: "IT service firms and companies that need an operations and security baseline",
       },
@@ -545,7 +545,7 @@ export const en: Dictionary = {
         pain: "Off-the-shelf tools miss real workflows; in-house builds lack an integrated business-to-engineering path.",
         method: "Deliver agentic process automation (IPA), vertical agents, and integrations—with engineers iterating on site.",
         deliverables: "Production-ready agent / automation solutions, integrations, enablement, and iteration plans.",
-        fit: "Teams with concrete pain points who need working systems, not demo theater.",
+        fit: "Teams with concrete operating issues who need production systems rather than demonstration prototypes.",
       },
       {
         title: "Long-term operations & iteration",
@@ -568,7 +568,7 @@ export const en: Dictionary = {
     sub: "Glorion now brokers compute resources: matching GPU hardware and domestic and overseas foundation-model APIs, and helping confirm specifications, match supply, and coordinate contracting and delivery.",
     eyebrow: "Compute brokerage",
     intro:
-      "Shipping intelligent applications takes more than on-site engineering—it also takes stable, compliant, clearly specified compute and model interfaces. We match RTX 5090, H200, and B300 for lease or purchase, and can still help with domestic and overseas model API access and settlement. Prices, inventory, and lead times are not published on this page.",
+      "Deploying intelligent applications requires more than on-site engineering. It also requires stable, compliant, and clearly specified compute and model interfaces. We match RTX 5090, H200, and B300 for lease or purchase, and can assist with domestic and overseas model API access and settlement. Prices, inventory, and lead times are not published on this page.",
     guideLabel: "View the compute trading guide",
     guideUrl: "https://xiejinian.github.io/tech_docs/glory/nvida.html",
     guideNote:
@@ -581,11 +581,11 @@ export const en: Dictionary = {
       },
       {
         title: "Domestic and overseas model APIs",
-        body: "Help connect domestic and overseas model interfaces, and sort out region, settlement, and access arrangements for training, inference, and application integration.",
+        body: "Help connect domestic and overseas model interfaces, and confirm region, settlement, and access arrangements for training, inference, and application integration.",
       },
     ],
     modelsTitle: "Hardware you can inquire about",
-    modelsSub: "These three systems are the public catalog. The page does not list batches, inventory, or reference prices. Choose a model and lease or purchase, then write specs, budget, and timing on the inquiry form.",
+    modelsSub: "These three systems are the public catalog. This page does not list batches, inventory, or reference prices. After selecting a model and lease or purchase, please provide specifications, budget, and timing on the inquiry form.",
     leaseCta: "Inquire to lease",
     purchaseCta: "Inquire to buy",
     models: [
@@ -593,7 +593,7 @@ export const en: Dictionary = {
         id: "rtx5090",
         name: "NVIDIA RTX 5090",
         tag: "Inference / multi-GPU workstation",
-        body: "For inference, fine-tuning, and multi-GPU workstations. Write cards per server, memory form, and facility needs on the inquiry form.",
+        body: "For inference, fine-tuning, and multi-GPU workstations. Please specify cards per server, memory configuration, and facility requirements on the inquiry form.",
         points: ["Lease or purchase", "Specs and price are confirmed in writing after the inquiry"],
       },
       {
@@ -601,7 +601,7 @@ export const en: Dictionary = {
         name: "NVIDIA H200",
         tag: "Training + inference",
         body: "Hopper generation for mixed training and inference. Interconnect, memory, and cluster scale need to be written before we match supply.",
-        points: ["Lease or purchase", "Say on the form whether you can wait for delivery"],
+        points: ["Lease or purchase", "Please indicate on the form whether delivery can be awaited"],
       },
       {
         id: "b300",
@@ -654,7 +654,7 @@ export const en: Dictionary = {
       },
       {
         title: "Match supply",
-        body: "Match discussable supply by lease or purchase, China or Southeast Asia—avoid comparing prices on incomplete specs.",
+        body: "Match available supply by lease or purchase, and by China or Southeast Asia. Avoid comparing prices when specifications are incomplete.",
       },
       {
         title: "Coordinate contracting and delivery",
@@ -663,17 +663,17 @@ export const en: Dictionary = {
     ],
     principlesTitle: "Public principles",
     principles: [
-      "Write specifications before comparing prices: model, memory, GPU count, interconnect, facility, and cooling. Missing any of these makes quotes incomparable.",
-      "Lease and purchase follow different commercial terms. Whether you can wait for delivery also needs to be aligned in writing.",
+      "Complete specifications before comparing prices: model, memory, GPU count, interconnect, facility, and cooling. If any of these is missing, quotes cannot be compared reliably.",
+      "Lease and purchase follow different commercial terms. Whether delivery can be awaited should also be aligned in writing.",
       "Source and deploy through compliant channels. China and Southeast Asia follow different paths; overseas deployments need the entity and reviews planned early.",
       "Align the contract and delivery plan before moving to subsequent funding steps.",
     ],
-    ctaTitle: "Tell us your compute or model need",
-    ctaSub: "Please complete the inquiry form. Clearer model, lease or purchase, quantity, budget, and timing make it possible to tell whether this is a demand we can move forward.",
+    ctaTitle: "Submit a compute or model requirement",
+    ctaSub: "Please complete the inquiry form. Clearer model, lease or purchase, quantity, budget, and timing make it possible to assess whether the requirement can proceed.",
   },
   computeInquiry: {
     title: "Compute procurement requirements",
-    sub: "Share specifications, use case, commercial frame, and timing so we can match discussable supply. This form is for matching only and is not a purchase commitment.",
+    sub: "Please provide specifications, use case, commercial framework, and timing so we can match available supply. This form is for matching only and is not a purchase commitment.",
     eyebrow: "Customer form",
     disclaimer:
       "Information here is used only to match compute resources. It is not a purchase commitment, and we use it only to respond.",
@@ -683,31 +683,31 @@ export const en: Dictionary = {
     optional: "Optional",
     submit: "Submit requirements",
     sending: "Sending…",
-    success: "We received your requirements and will match supply and follow up soon.",
-    error: "Something went wrong. Please try again, or reach us by email.",
+    success: "We have received your requirements and will match available supply, then follow up.",
+    error: "The submission could not be completed. Please try again, or contact us by email.",
     back: "Back to compute & APIs",
     selectedOffer: "Model and lease or purchase are prefilled. You can still edit them before submit.",
     changeOffer: "Choose a different model",
     sections: {
       basic: {
         title: "01 Company & contacts",
-        lead: "Background and the people we should talk to",
+        lead: "Company background and procurement contacts",
       },
       specs: {
         title: "02 Compute specifications",
-        lead: "More detail means a faster, cleaner match",
+        lead: "Complete specifications improve matching quality",
       },
       scenario: {
         title: "03 Use case & context",
-        lead: "Helps us match the right resource shape",
+        lead: "Used to match the appropriate resource configuration",
       },
       commercial: {
         title: "04 Contract & funding",
-        lead: "A clear commercial frame avoids later friction",
+        lead: "A defined commercial framework reduces later disagreement",
       },
       timeline: {
         title: "05 Timing & delivery",
-        lead: "Write the earliest start date, and whether you can wait",
+        lead: "State the earliest required date, and whether delivery can be awaited",
       },
       other: {
         title: "06 Other requirements",
@@ -763,13 +763,13 @@ export const en: Dictionary = {
     },
   },
   industries: {
-    title: "How to choose",
-    sub: "Match the client type first, then the entry point and the later expansion. Pilot scope, owner, and acceptance metrics are agreed in writing before work starts.",
+    title: "Selection guide",
+    sub: "Identify the client type first, then the entry point and subsequent expansion. Pilot scope, owner, and acceptance metrics are agreed in writing before the engagement starts.",
     items: [
       {
         title: "Manufacturers",
         priority: "primary",
-        persona: "Teams that want AI in the shop and the plan, not a platform nobody will run.",
+        persona: "Teams that need AI embedded in shop-floor and planning work, rather than a platform that is unlikely to be used.",
         scenarios: [
           "Start: a manufacturing agent or a single-department pilot",
           "Next: scheduling, manufacturing execution, and system connectors",
@@ -784,29 +784,29 @@ export const en: Dictionary = {
       {
         title: "Cross-border brands",
         priority: "primary",
-        persona: "Products have to go overseas, while classification, policy, and follow-up sit in different roles.",
+        persona: "Products are sold overseas, while classification, policy review, and follow-up sit across different roles.",
         scenarios: [
           "Start: cross-border compliance, beginning with classification and policy matching",
           "Next: multi-account content production",
           "Later: service and customer follow-up",
         ],
         problems: [
-          "Compliance judgment depends on people reading policy by hand",
-          "Content production and placement lack a return loop",
-          "Inbound inquiries are not followed through",
+          "Compliance judgment depends on manual policy review",
+          "Content production and placement lack a feedback loop",
+          "Inbound inquiries are not followed through to closure",
         ],
       },
       {
         title: "Education and retail",
         priority: "primary",
-        persona: "Prove the method in one campus or one store before copying it at headquarters.",
+        persona: "Validate the method in one campus or one store before considering headquarters replication.",
         scenarios: [
           "Start: a training platform or a commerce mini-program",
           "Next: headquarters templates",
           "Later: follow-up and customer operations",
         ],
         problems: [
-          "Store workflows and headquarters rules do not match",
+          "Store workflows and headquarters requirements are not aligned",
           "Commerce and service touchpoints are split",
           "There is no operating template that can be copied",
         ],
@@ -814,7 +814,7 @@ export const en: Dictionary = {
       {
         title: "IT service firms",
         priority: "primary",
-        persona: "Teams that need operations and security products they can trial and later package, not a one-shot purchase.",
+        persona: "Teams that need operations and security products they can trial and later combine, rather than purchasing the full set at once.",
         scenarios: [
           "Start: trial 1–2 operations and security products",
           "Next: package log, access, and security lines",
@@ -828,15 +828,15 @@ export const en: Dictionary = {
       {
         title: "Hardware brands",
         priority: "primary",
-        persona: "Brands that want AI on the device, licensed category by category.",
+        persona: "Brands that need AI capability on the device, licensed category by category.",
         scenarios: [
           "Start: preload AI software on one device line",
           "Next: license per unit and extend to more categories",
         ],
         problems: [
           "Hardware supply and software licensing are not confirmed separately",
-          "Minimum quantity and delivery cadence are unclear",
-          "Prototype, production, and channel status get mixed together",
+          "Minimum quantity and delivery cadence are not clearly defined",
+          "Prototype, production, and channel status need to be confirmed separately",
         ],
       },
       {
@@ -937,7 +937,7 @@ export const en: Dictionary = {
   },
   cases: {
     title: "Case studies",
-    sub: "Read each project as entry, closed loop, and later expansion. Cases are anonymized. Outcomes follow each project’s acceptance criteria.",
+    sub: "Each project is presented by entry point, closed-loop path, and subsequent expansion. Cases are anonymized. Outcomes follow the acceptance criteria of that project.",
     labels: {
       challenge: "Background & challenge",
       approach: "How we engaged",
@@ -948,7 +948,7 @@ export const en: Dictionary = {
       applicable: "Where it applies",
       enterpriseTitle: "Industry and growing businesses",
       enterpriseLead:
-        "Nesting and cutting, trade documents, local hiring, and import-trade coordination—systems built around the step that actually blocks daily work.",
+        "Nesting and cutting, trade documents, local hiring, and import-trade coordination—systems built around the operating constraint that blocks daily work.",
       publicTitle: "Public services",
       publicLead:
         "Emergency knowledge services, intelligent contact centers, and consumer-protection case handling for government operations.",
@@ -977,11 +977,11 @@ export const en: Dictionary = {
         title: "Import-trade full-chain management platform",
         industry: "Bulk-commodity trade",
         summary:
-          "A main chain of contract, container, inventory, pricing, customs, and settlement—turning spreadsheet-and-chat import trade into a traceable operating system.",
+          "A main chain of contract, container, inventory, pricing, customs, and settlement, moving import trade from spreadsheet and messaging coordination into a traceable operating system.",
         challenge:
-          "Import trade is a long chain with many parties, currencies, documents, and time points. Traditional work splits knowledge: sales owns contracts, documentation owns containers, the warehouse owns stock, and finance reconciles again. As volume grows, duplicate entry, inconsistent figures, and hard tracing all get worse—and operating judgment arrives too late.",
+          "Import trade is a long chain with many parties, currencies, documents, and time points. Traditional work splits knowledge: sales holds contracts, documentation holds containers, the warehouse holds stock, and finance reconciles again. As volume grows, duplicate entry, inconsistent figures, and difficult tracing increase, and operating judgment arrives too late.",
         approach:
-          "We aligned on site around contract → fulfillment → settlement, turned each role’s work into status-based queues, then added treasury ledgers, document templates, and control traces—avoiding a system that only stores contracts.",
+          "We aligned on site around contract, fulfillment, and settlement, converted each role’s work into status-based queues, then added treasury ledgers, document templates, and control traces, so the system would do more than store contracts.",
         solution:
           "A collaboration platform covering master data, contracts, containers, inventory, pricing, customs, funds settlement, and monitoring. Purchase, domestic, and sales contracts link to containers, goods, and funds. Pricing and customs enter each role’s queue by status. Finance keeps ledgers by fund type and handles offsets, overpayments, claims, and other non-standard settlement.",
         modules: [
@@ -995,7 +995,7 @@ export const en: Dictionary = {
           },
           {
             title: "Pricing and customs work pools",
-            body: "Split queues by not-yet-priced / no-pricing-needed / priced, and by not-cleared / second filing / cleared, so each role enters its own list instead of hunting a master sheet.",
+            body: "Split queues by not-yet-priced, no-pricing-needed, and priced, and by not-cleared, second filing, and cleared, so each role enters its own list rather than reviewing a master spreadsheet.",
           },
           {
             title: "Settlement and controls",
@@ -1007,14 +1007,14 @@ export const en: Dictionary = {
           },
         ],
         results: [
-          "Contracts track fulfillment, containers, inventory, and settlement—not just an archive",
+          "Contracts track fulfillment, containers, inventory, and settlement, beyond archival storage",
           "Pricing, customs, and alerts enter role queues by status, cutting cross-role reconciliation",
           "Complex settlement (offsets, overpayments, claims, discounts, interest) with an audit trail",
         ],
         highlights: [
-          "A complete contract chain, not a contract folder",
+          "A complete contract chain covering archive and subsequent execution",
           "Status-based work pools that lower collaboration cost",
-          "Engineered delivery that can be deployed and operated, not a one-off demo",
+          "Engineered delivery that can be deployed and operated over time",
         ],
         applicable: [
           "Import trades centered on lots or containers",
@@ -1030,9 +1030,9 @@ export const en: Dictionary = {
         title: "County talent-hiring platform digital upgrade",
         industry: "Human resources / local hiring",
         summary:
-          "Upgrade a traditional job site into a multi-end local talent platform covering search, hiring, chat, and interviews—on top of existing data, without a stop-the-world cutover.",
+          "Upgrade a traditional job site into a multi-end local talent platform covering search, hiring, communication, and interviews, while preserving existing data and avoiding a full shutdown during cutover.",
         challenge:
-          "Local hiring is not a national job board: employers want nearby talent, fast chat, and low-friction posting; job seekers want commute, authentic local roles, and simple flows. The legacy site had inconsistent branding, deep filter trees, a weak local/township default, scattered member centers, experience gaps across PC / mobile web / mini program / app, and fragile upload and messaging paths.",
+          "Local hiring differs from a national job board. Employers need nearby talent, prompt communication, and low-friction posting; job seekers need commute distance, authentic local roles, and simple flows. The legacy site had inconsistent branding, deep filter trees, a weak local and township default, scattered member centers, experience gaps across PC, mobile web, mini program, and app, and fragile upload and messaging paths.",
         approach:
           "We upgraded progressively on the existing business data: unify visual language and core flows first, then localized filters and multi-end collaboration, so the platform could keep running and go live in stages.",
         solution:
@@ -1056,17 +1056,17 @@ export const en: Dictionary = {
           },
           {
             title: "Multi-end and reliability",
-            body: "Four ends share accounts and data. Native for high-frequency core, secure web for complex low-frequency work. Stronger upload checks, retries, rate limits, backups, and health checks.",
+            body: "Four channels share accounts and data. Native clients are used for high-frequency core work; secure web views cover complex low-frequency work. Upload checks, retries, rate limits, backups, and health checks are strengthened.",
           },
         ],
         results: [
           "Main pages share one visual and interaction language, so the brand is easier to recognize",
           "Job-seeker and hiring flows are continuous; employers can post, screen, chat, and interview",
-          "Four ends cover core scenes with unified accounts and more stable uploads and messaging",
+          "Four channels cover core scenarios with unified accounts and more stable uploads and messaging",
         ],
         highlights: [
           "Localization is not locking a single city: local-first, township reach, and a path to grow",
-          "The upgrade covers job seeker, employer, and production operations—not a skin-only refresh",
+          "The upgrade covers job-seeker, employer, and production operations, beyond a visual refresh",
           "Progressive upgrade on the existing system, fit for a live hiring platform",
         ],
         applicable: [
@@ -1083,28 +1083,28 @@ export const en: Dictionary = {
         group: "enterprise",
         featured: true,
         path: {
-          entry: "Start from shop-floor cutting, and get a nesting plan and a production board running first.",
+          entry: "Start from shop-floor cutting, and first put a nesting plan and a production board into operation.",
           loop: "Orders and sheet constraints become a computable cutting plan, with progress on the board.",
-          expand: "After the proof, connect a manufacturing agent and a fuller scheduling and execution stack.",
+          expand: "After validation, connect a manufacturing agent and a fuller scheduling and execution capability.",
         },
         title: "Shop-floor AI nesting and cutting",
         industry: "Smart manufacturing / SME",
         summary:
-          "Use algorithms to nest and schedule cutting, cut material waste, and show live status on a production board. A processing plant can start from one shop-floor pain—not a MES nobody will run.",
+          "Use algorithms to nest and schedule cutting, reduce material waste, and show live status on a production board. A processing plant can start from one shop-floor constraint, rather than a manufacturing system that is unlikely to be adopted.",
         challenge:
-          "Nesting still lives with a few veterans: slow planning, leftover stock, and little visibility of live status, so material cost and due dates are hard to control.",
+          "Nesting still depends on a few experienced staff: planning is slow, leftover stock is high, and live status has limited visibility, so material cost and due dates are hard to control.",
         approach:
-          "Start with one line’s cutting step: get a computable nesting plan and a production board live, then expand to neighboring processes once it is used.",
+          "Start with one line’s cutting step: put a computable nesting plan and a production board into operation, then expand to neighboring processes after validation.",
         solution:
           "AI nesting plus a production board: take orders and sheet constraints, propose an executable cutting plan, and keep shop-floor status on the same board so teams can compare and adjust.",
         results: [
-          "Nesting plans can be computed and compared, not only passed on by word of mouth",
+          "Nesting plans can be computed and compared, reducing dependence on informal handover",
           "Progress is visible on the board, so exceptions show up sooner",
           "A small loop that can go live, then connect to broader planning and process work",
         ],
         highlights: [
           "An SME manufacturer can start with one shop-floor closed loop",
-          "Nesting and the production board ship together—not an empty platform first",
+          "Nesting and the production board are delivered together, without first building an unused platform",
         ],
         applicable: [
           "Sheet, profile, and similar cutting shops",
@@ -1119,13 +1119,13 @@ export const en: Dictionary = {
         title: "AI generation of trade documents",
         industry: "Trade supply chain / SME",
         summary:
-          "Turn contracts, invoices, packing lists and other trade documents from re-keying into AI draft-and-check, so documentation staff spend time on exceptions—not retyping every form.",
+          "Move contracts, invoices, packing lists and other trade documents from re-keying to AI-assisted drafting and review, so documentation staff can focus on exceptions rather than retyping every form.",
         challenge:
-          "Many document types, repeated fields, easy human error. When volume spikes, documentation is the bottleneck; bad documents then delay customs, settlement, and delivery.",
+          "Document types are numerous, fields are repeated, and manual entry is error-prone. When volume rises, documentation becomes the bottleneck; incorrect documents then delay customs, settlement, and delivery.",
         approach:
-          "Cover the most-used document types and review rules first, as a daily drafting assistant—not a full external-system integration on day one.",
+          "Cover the most-used document types and review rules first as a daily drafting assistant, rather than integrating every external system at the outset.",
         solution:
-          "Draft documents from existing contract and cargo data, check completeness and consistency by rule, then let people confirm before export or archive—taking re-keying off the critical path.",
+          "Draft documents from existing contract and cargo data, check completeness and consistency by rule, then confirm before export or archive, removing re-keying from the critical path.",
         results: [
           "Common documents pull master data automatically, with less duplicate entry",
           "Obvious gaps and mismatches can be caught before submit",
@@ -1133,7 +1133,7 @@ export const en: Dictionary = {
         ],
         highlights: [
           "A short-cycle loop for small and mid-size trade teams",
-          "Drafting and checking together, so bad documents hurt fulfillment less",
+          "Drafting and checking in one process, so incorrect documents have less impact on fulfillment",
         ],
         applicable: [
           "Exporters whose documents still move on spreadsheets",
@@ -1148,15 +1148,15 @@ export const en: Dictionary = {
         title: "Internal skills and knowledge market for manufacturers",
         industry: "Equipment manufacturing / knowledge",
         summary:
-          "Turn veteran know-how and scattered files into an internal skills market so process, maintenance, and operating knowledge can be searched and reused—and new hires ramp faster.",
+          "Turn experienced staff knowledge and scattered files into an internal skills market, so process, maintenance, and operating knowledge can be searched and reused, and new hires can become productive sooner.",
         challenge:
-          "Critical skill sits with a few veterans. Technical files live in drives and chat. New hires take too long to ramp, and the same questions get asked and answered again.",
+          "Critical skill sits with a few experienced staff. Technical files are stored in shared drives and messaging tools. New hires take longer to become productive, and the same questions are asked and answered repeatedly.",
         approach:
           "Capture high-frequency skills and typical issues first as a searchable internal market, then add expert notes and incentives as usage proves out.",
         solution:
-          "An internal skills and knowledge entry: skill cards, experience notes, and Q&A search in one place, so the line can find a usable method by process or fault type instead of hunting for a person.",
+          "An internal skills and knowledge entry: skill cards, experience notes, and Q&A search in one place, so line staff can find a usable method by process or fault type without repeated personal inquiry.",
         results: [
-          "High-frequency skills become searchable items instead of oral tradition",
+          "High-frequency skills become searchable items rather than informal verbal handover",
           "Similar issues can reuse what already worked",
           "A single place for later expert collaboration and training packs",
         ],
@@ -1183,9 +1183,9 @@ export const en: Dictionary = {
         title: "Integrated internet consumer-protection handling",
         industry: "Market regulation / public-sector digital",
         summary:
-          "A “one library, one platform, one cockpit” stack for complaints and reports, with the national complaints platform and local handling on the same closed loop.",
+          "A “one library, one platform, one cockpit” architecture for complaints and reports, with the national complaints platform and local handling on the same closed loop.",
         challenge:
-          "Online consumer complaints are high-volume and time-bound. Limited staff put mediation quality under pressure, and complex procedures are easy to miss. Systems were built in batches with scattered data; the case lake was weakly used for outbreak warning. Cases diverted from the national platform still risked duplicate entry, with key results hard to write back.",
+          "Online consumer complaints are high-volume and time-bound. Limited staff put mediation quality under pressure, and complex procedures are easy to overlook. Systems were built in batches with scattered data; the case repository was weakly used for outbreak warning. Cases diverted from the national platform still risked duplicate entry, with key results difficult to write back.",
         approach:
           "We rebuilt handling flows with the operations team, putting data fusion, case work, risk warning, and cross-platform collaboration in one architecture: centralized intake and dispatch first, then complex cases and prevention.",
         solution:
@@ -1217,7 +1217,7 @@ export const en: Dictionary = {
         challenge:
           "Emergency knowledge is large and heterogeneous; much of it had not been digitized or structured. A graph foundation existed, but unified handling, after-action warning, relationship models, similar-object analysis, and time-series analysis were still too weak for frontline search and Q&A.",
         approach:
-          "We defined knowledge scope and service scenes with the operations team, then co-built in stages—processing, construction, graph applications—rather than handing over a library no one could run.",
+          "We defined knowledge scope and service scenarios with the operations team, then co-built in stages across processing, construction, and graph applications, so the library could be operated after handover.",
         solution:
           "Professional libraries for accidents, natural disasters, laws and regulations, emergency plans, and emergency knowledge; unified management of heterogeneous sources; graph analysis for relationships, similar objects, and time series; and a portal for intelligent search, Q&A, and recommendations.",
         results: [
@@ -1242,7 +1242,7 @@ export const en: Dictionary = {
         challenge:
           "Public inquiries cover high-frequency services such as household registration and entry-exit. The legacy contact center needed simultaneous upgrades across the voice robot, IVR, human handoff, SMS, recording, business-system integration, and precinct-level phone access before it could serve the full scene—not a single-point robot demo.",
         approach:
-          "We treated live call flow as the field, designing the voice portal, contact center, and business systems as one path: close navigation and human handoff first, then extend outbound, SMS, and recording into the ticket archive.",
+          "Live call flow was treated as the operating field. The voice portal, contact center, and business systems were designed as one path: navigation and human handoff first, then outbound calling, SMS, and recording into the ticket archive.",
         solution:
           "An intelligent voice robot with a redesigned IVR so calls reach a robot node; real-time human handoff; SMS and ticket-system invocation; connections to household-registration, entry-exit, and other business systems; outbound calling for precinct phones; and ongoing voice/text navigation operations.",
         results: [
@@ -1251,7 +1251,7 @@ export const en: Dictionary = {
           "Integration across the contact center, SMS, tickets, and business systems",
         ],
         highlights: [
-          "Full-chain voice intelligence, not a single-point robot",
+          "Full-chain voice intelligence across the contact-center workflow",
           "Service that can reach precinct-level phone access",
         ],
         disclosure: "low",
@@ -1263,7 +1263,7 @@ export const en: Dictionary = {
     title: "Insights",
     sub: "Methodology notes, industry observations, and project retrospectives—field experience made shareable.",
     categories: ["Methodology", "Industry trends", "Project retrospectives"],
-    empty: "More articles are on the way. If you want to discuss a topic, reach us via Contact.",
+    empty: "Additional articles are in preparation. To discuss a specific topic, please contact us through the Contact page.",
     placeholders: [
       {
         title: "Why FDE beats turnkey outsourcing for AI programs",
@@ -1275,7 +1275,7 @@ export const en: Dictionary = {
         title: "In smart manufacturing, which scenario shows KPIs first?",
         category: "Industry trends",
         excerpt:
-          "From exception response to quality assistance—choose milestones over concept shopping.",
+          "From exception response to quality assistance, selection should follow milestones rather than conceptual proposals.",
       },
       {
         title: "From POC to reusable engine: pacing what we learned",
@@ -1287,19 +1287,19 @@ export const en: Dictionary = {
   },
   careers: {
     title: "Careers",
-    sub: "If you want to walk into the client’s reality and turn technology into measurable outcomes—you may belong here.",
+    sub: "For engineers and consultants who work in the client’s operating environment and turn technology into measurable business outcomes.",
     why: {
       title: "Why Glorion",
       points: [
-        "Real operating environments—accountable to business KPIs, not slideware",
+        "Real operating environments, accountable to business KPIs and delivered results",
         "Technical committee and learning systems that invest in craft",
         "A full path across consulting, engineering, delivery, and productization",
-        "High-signal peers with experience from leading platforms",
+        "Collaboration with colleagues who bring experience from leading technology platforms",
       ],
     },
     culture: {
       title: "Culture & working style",
-      body: "Forward-deployed work demands communication and empathy: you must hear business language and explain technical constraints clearly. We favor candor, short feedback loops, and outcomes over jargon. Growth comes from turning ambiguous needs into verifiable milestones.",
+      body: "Forward-deployed work requires communication and empathy: team members must understand business language and explain technical constraints clearly. We favor candor, short feedback loops, and measurable outcomes. Growth comes from turning ambiguous needs into verifiable milestones.",
     },
     roles: {
       title: "Open roles",
@@ -1325,7 +1325,7 @@ export const en: Dictionary = {
   },
   contact: {
     title: "Contact",
-    sub: "Tell us what you need—we will respond as soon as we can.",
+    sub: "Please describe your requirement. We will respond as soon as possible.",
     office: "Office",
     officeValue: "Hangzhou, China",
     form: {
@@ -1340,11 +1340,11 @@ export const en: Dictionary = {
       name: "Name",
       email: "Email",
       company: "Company / organization",
-      message: "Describe one time-consuming workflow, the anonymized samples you can share, and the acceptance metrics you care about",
+      message: "Describe one time-consuming workflow, the anonymized samples you can provide, and the acceptance metrics you expect",
       submit: "Submit",
       sending: "Sending…",
-      success: "Thanks—we received your message and will be in touch soon.",
-      error: "Something went wrong. Please try again, or reach us by email.",
+      success: "We have received your message and will respond shortly.",
+      error: "The submission could not be completed. Please try again, or contact us by email.",
       notConfigured:
         "Inquiry delivery is not configured yet. Please try again later or use the published contact details.",
       privacyNote:

@@ -48,7 +48,7 @@ export function Footer({ locale, dict }: Props) {
 
         <div>
           <p className="mb-3 text-sm font-semibold tracking-wide text-[var(--ink)]">
-            {locale === "zh" ? "开始合作" : "Get started"}
+            {locale === "zh" ? "开始合作" : "Work with us"}
           </p>
           <ul className="space-y-2 text-sm text-[var(--ink-soft)]">
             <li>

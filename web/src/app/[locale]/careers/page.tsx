@@ -72,7 +72,7 @@ export default async function CareersPage({ params }: Props) {
                     href={localePath(raw, "/contact?intent=career")}
                     className="btn btn-secondary !min-h-9 !px-4 !text-sm"
                   >
-                    {raw === "zh" ? "投递 / 沟通" : "Apply / Talk"}
+                    {raw === "zh" ? "投递与沟通" : "Apply or inquire"}
                   </Link>
                 </article>
               </Reveal>

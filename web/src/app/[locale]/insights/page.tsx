@@ -34,7 +34,7 @@ export default async function InsightsPage({ params }: Props) {
               <h2 className="heading mt-4 text-2xl sm:text-3xl">
                 {raw === "zh"
                   ? "洞察栏目正在筹备中"
-                  : "Insights is being prepared"}
+                  : "The insights section is in preparation"}
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-[var(--ink-soft)]">
                 {dict.insights.empty}

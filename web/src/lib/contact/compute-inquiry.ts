@@ -80,13 +80,13 @@ export const COMPUTE_INQUIRY_OPTIONS = {
     opt("rtx5090", "NVIDIA RTX 5090", "NVIDIA RTX 5090"),
     opt("h200", "NVIDIA H200", "NVIDIA H200"),
     opt("b300", "NVIDIA B300", "NVIDIA B300"),
-    opt("other", "其他 / 还不确定", "Other / not sure yet"),
+    opt("other", "其他 / 尚未确定", "Other / not yet determined"),
   ],
   network: [
     opt("ib400", "400G InfiniBand", "400G InfiniBand"),
     opt("ib200", "200G IB 可接受", "200G IB acceptable"),
     opt("nvlink", "NVLink / NVSwitch 互联", "NVLink / NVSwitch"),
-    opt("ethernet", "以太网即可", "Ethernet is enough"),
+    opt("ethernet", "以太网即可满足", "Ethernet is sufficient"),
     opt("none", "无特殊要求", "No special requirement"),
   ],
   storage: [
@@ -104,8 +104,8 @@ export const COMPUTE_INQUIRY_OPTIONS = {
   ],
   batchDelivery: [
     opt("yes_flex", "可以，有弹性窗口", "Yes, with a flexible window"),
-    opt("no", "否，需一次到位", "No — must arrive in one batch"),
-    opt("discuss", "可以商量", "Open to discussion"),
+    opt("no", "否，需一次性交付", "No — single-batch delivery required"),
+    opt("discuss", "可协商", "Open to discussion"),
   ],
   location: [
     opt("north", "华北（北京 / 河北）", "North China (Beijing / Hebei)"),
@@ -146,7 +146,7 @@ export const COMPUTE_INQUIRY_OPTIONS = {
     opt("deposit3_pay1", "押三付一（按月）", "3-month deposit, monthly pay"),
     opt("deposit3_pay3", "押三付三（季付）", "3-month deposit, quarterly pay"),
     opt("annual", "年付（全年一次）", "Annual prepay"),
-    opt("discuss", "需要商议", "Need to discuss"),
+    opt("discuss", "需另行商议", "To be discussed"),
   ],
   budgetRange: [
     opt("lt100", "100 万以内", "Under RMB 1M"),
@@ -185,8 +185,8 @@ export const COMPUTE_INQUIRY_OPTIONS = {
   ],
   phasedDelivery: [
     opt("yes", "可以", "Yes"),
-    opt("no", "否，需一次到位", "No — must arrive in one batch"),
-    opt("discuss", "可以商量", "Open to discussion"),
+    opt("no", "否，需一次性交付", "No — single-batch delivery required"),
+    opt("discuss", "可协商", "Open to discussion"),
   ],
   compliance: [
     opt("mlps2", "等保二级以上", "MLPS Level 2 or above"),

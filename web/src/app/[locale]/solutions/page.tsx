@@ -29,8 +29,8 @@ export default async function SolutionsPage({ params }: Props) {
           deliverables: "交付物",
           fit: "适用客户",
           service: "自营交付能力",
-          anchor: "选型锚点",
-          inquire: "去询价",
+          anchor: "选型要点",
+          inquire: "前往询价",
         }
       : {
           pain: "Pain point",
